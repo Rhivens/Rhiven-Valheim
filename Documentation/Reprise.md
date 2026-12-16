@@ -1,0 +1,5 @@
+# Reprendre après interruption du chat
+
+Point de reprise : 16/12/2026, RhiValheim v0.2.0, lot 01 testé en solo, lot 02 non installé. Lire README, ROADMAP, Architecture, inventaire et recette. Ne pas recommencer les lots 00 et 01 sans raison. Rechercher les nouveaux mods, ne pas se limiter à RhivenLast 3.0. Seasonality RustyMods retenu ; Willybach HD Seasonality facultatif. Auditer les alternatives d'immersion, météo, éclairage, eau et effets avant de proposer le prochain petit lot. Tester par lot, pas par mod. Ne pas toucher à la partie vanilla.
+
+Source documentaire : copie texte de 3 839 lignes du chat Valheim, jusqu'à la recherche du lot 02 interrompue. Captures, anciens YAML, exports Gale et logs originaux non inclus dans cette copie ; les versions et résultats cités proviennent des analyses rapportées. Conserver la transcription originale localement ; ne pas la publier intégralement dans un dépôt public. Les décisions ultérieures remplacent les suggestions initiales contradictoires (RtD avant Epic Loot, Rusty avant shudnal, ConfigManager UnOfficial avant officiel).
