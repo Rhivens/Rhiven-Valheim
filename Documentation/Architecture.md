@@ -43,3 +43,24 @@ Périmètre : mods disponibles sur Hexium pour le partage dans Gale. Les statuts
 - [TurretRevamped](https://valheim.hexium.gg/mods/blacks7ar/TurretRevamped) : CorewoodFortified apporte déjà sa propre baliste.
 
 OreMines reste suivi dans l’entrée « Donjons » ci-dessus.
+
+### Deuxième lot de candidats du 21 décembre 2026
+
+Les onze candidats sont disponibles sur Hexium pour Gale. Leur présence ici ne vaut ni installation ni validation sur Valheim 1.0.32. Garder les mêmes mods et versions de gameplay dans les profils Classique et HD ; tester en coopération les fonctions partagées.
+
+**Confort coopératif : à tester ensemble**
+- [SleepSkip](https://valheim.hexium.gg/mods/Azumatt/SleepSkip) : vote de passage de la nuit. Installer côté client et serveur ; vérifier à deux joueurs, dont un qui ne vote pas.
+- [Recycle N Reclaim](https://valheim.hexium.gg/mods/Azumatt/Recycle_N_Reclaim) : recycler le matériel avec un remboursement partiel ; tester un objet amélioré et l’intégration avec AzuExtendedPlayerInventory, annoncé compatible par l’auteur.
+- [AzuAutoStore](https://valheim.hexium.gg/mods/Azumatt/AzuAutoStore) : dépose les objets dans les coffres ; AzuCraftyBoxes y prélève les ressources pour fabriquer ou construire. Pas de doublon fonctionnel. Vérifier sa présence dans l’export Gale avant de l’ajouter ; commencer par le dépôt à la touche, sans ramassage au sol.
+
+**Portails et carte : à revalider ensemble**
+- [XPortalNetworks](https://valheim.hexium.gg/mods/Vapok/XPortalNetworks) : destinations et réseaux de portails, côté client et serveur ; ne pas cumuler avec AnyPortal. XPortal a déjà fonctionné avant la 1.0 dans un précédent pack, mais confirmer qu’il s’agissait bien de Networks, distinct du XPortal d’origine.
+- [ServerSideMap](https://valheim.hexium.gg/mods/Mydayyy/ServerSideMap) : exploration partagée et synchronisée à la connexion, déjà testée avec succès avant la 1.0. Client et serveur ; groupe PC uniquement, hébergement sans crossplay/PlayFab. Tester à deux : traversée de portails, exploration, puis synchronisation de la carte après reconnexion.
+
+**Essais séparés ou options**
+- [DualWielder](https://valheim.hexium.gg/mods/RustyMods/DualWielder) : remplaçant possible du DualWield de Smoothbrain, marqué obsolète sur Thunderstore. Autorise des armes de types différents et utilise sa propre compétence. Essayer à part, sans cumuler les deux ni présumer d’un transfert des niveaux, sur un personnage de test.
+- [DestroyIt](https://valheim.hexium.gg/mods/MagicMike/DestroyIt) : retrait des bateaux et chariots au marteau. Garder la confirmation de démolition de zone ; tester hors de la base et avec un bateau de BoatAdditions si ce dernier est retenu.
+- [Low Health Indicator](https://valheim.hexium.gg/mods/YouDied/Low_Health_Indicator) : option locale, non requise pour rejoindre la partie. Par défaut : alerte à 25 PV ou moins lorsque les trois emplacements de nourriture sont vides.
+- [MyDirtyHoe](https://valheim.hexium.gg/mods/MagicMike/MyDirtyHoe) : terrassement et routes. Tester sur une copie du monde, sans les rivières expérimentales pour le premier essai.
+- [AzuContainerSizes](https://valheim.hexium.gg/mods/Azumatt/AzuContainerSizes) : change la capacité des conteneurs, contrairement à AzuCraftyBoxes. En réserve si le stockage vanilla devient trop juste.
+- [ReforgedPotential](https://valheim.hexium.gg/mods/Akuichi/ReforgedPotential) : en réserve ; le taux de réussite par défaut de 100 % à la Forge du potentiel modifie fortement l’équilibre.
