@@ -11,6 +11,7 @@ Même monde et gameplay pour tous ; rendu personnel classique ou HD. Willybach H
 
 ## Candidats non installés / non validés
 - Exploration : Warpalicious More World Locations AIO, Underground Ruins, Forbidden Catacombs ; éviter doublons AIO et contrôler saturation des lieux avec RtD.
+- Donjons : [OreMines 1.2.1 (Hexium)](https://valheim.hexium.gg/mods/blacks7ar/OreMines) — **candidat à tester, non intégré**. Sur un monde jetable avec le socle actuel, tester en GodMode l’accès à une mine OreMines et à un donjon RtD, puis relire `LogOutput.log` pour les erreurs de génération ou d’entrée. L’alerte publiée vise RtDDungeons ; la coexistence avec RtDLegends reste à valider. Vérifier séparément l’effet du renouvellement du minerai sur la progression coopérative.
 - Magie : Magic Supremacy, MagicPlugin, Wizardry, Rune Magic ; évaluer complémentarité avec RtDMythics avant installation.
 - Combat/compétences : Smoothbrain (Mining, Lumberjacking, Farming, Ranching, Cooking, Sailing, Foraging, Building, Vitality, Evasion, selon disponibilité), DualWield, Resurrection ; CreatureLevelAndLootControl et Valheim Legends à étudier.
 - PNJ : RenegadeVikings (hostiles, compagnons et marchands selon audit), VillageNPCs ; vérifier coexistence et réseau.
