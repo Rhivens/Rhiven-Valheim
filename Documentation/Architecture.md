@@ -20,3 +20,26 @@ Même monde et gameplay pour tous ; rendu personnel classique ou HD. Willybach H
 - QoL : AdventureBackpacks et autres alternatives modernes ; éviter doublons.
 
 Ces noms sont des pistes issues des échanges, non des recommandations vérifiées aujourd'hui. Les versions et compatibilités documentaires devront être revérifiées avant installation.
+
+### Lot de candidats du 21 décembre 2026
+
+Périmètre : mods disponibles sur Hexium pour le partage dans Gale. Les statuts ci-dessous ne décrivent pas une installation ; les essais restent à faire sur Valheim 1.0.32 avec RhiValheim. Les ajouts de gameplay retenus iront dans le socle commun Classique/HD, pas dans les options graphiques.
+
+**Retenus pour test**
+- Potions : [Fermenting](https://valheim.hexium.gg/mods/blacks7ar/Fermenting). Garder les potions vanilla ; régler le gain de vitesse et de rendement avec modération.
+- Fortifications : [CorewoodFortified](https://valheim.hexium.gg/mods/MagicMike/CorewoodFortified). Tester sa propre baliste et le rechargement en coopération, sans TurretRevamped.
+- Collecte : [FeatherCollector](https://valheim.hexium.gg/mods/blacks7ar/FeatherCollector), [TarCollector](https://valheim.hexium.gg/mods/blacks7ar/TarCollector) et [GuckCollector](https://valheim.hexium.gg/mods/blacks7ar/GuckCollector). Déjà utilisés avec succès dans un ancien modpack ; à revalider en un seul lot (pose et récolte de chacun, dans ses conditions d’usage).
+
+**Candidats à trancher**
+- [OdinsHares](https://valheim.hexium.gg/mods/blacks7ar/OdinsHares) : élevage de lièvres des Mistlands annoncé ; vérifier aussi l’effet des nouvelles recettes sur la progression.
+- [FineWoodFurnitures](https://valheim.hexium.gg/mods/blacks7ar/FineWoodFurnitures) : mobilier pour les bases ; ne pas cumuler avec `FineWoodPieces`, signalé incompatible par Hexium.
+- [BoatAdditions](https://valheim.hexium.gg/mods/blacks7ar/BoatAdditions) : tester la navigation avec RtDOcean et la persistance de l’ancrage après reconnexion.
+- [FoodDurationMultiplier](https://valheim.hexium.gg/mods/blacks7ar/FoodDurationMultiplier) : coup de pouce volontaire, avec un réglage modéré de la durée ; vérifier l’effet sur l’équilibre de ValheimCuisine.
+
+**Écartés pour ce lot**
+- [SeedBed](https://valheim.hexium.gg/mods/blacks7ar/SeedBed) : conserver les contraintes de culture et de biome.
+- [BetterStations](https://valheim.hexium.gg/mods/blacks7ar/BetterStations) : conserver AzuCraftyBoxes seul pour l’atelier ; pas de conflit technique établi.
+- [Herbalist](https://valheim.hexium.gg/mods/blacks7ar/Herbalist) : garder les potions vanilla avec Fermenting, sans nouvelle filière.
+- [TurretRevamped](https://valheim.hexium.gg/mods/blacks7ar/TurretRevamped) : CorewoodFortified apporte déjà sa propre baliste.
+
+OreMines reste suivi dans l’entrée « Donjons » ci-dessus.
