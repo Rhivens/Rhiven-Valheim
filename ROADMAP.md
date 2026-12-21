@@ -1,5 +1,7 @@
 # Feuille de route
 
+Pour connaître les installations du 21 décembre, consulter l’[inventaire actuel des 44 paquets Gale](Modlists/LoadOrder.md). Le tableau et les notes ci-dessous décrivent la planification du 16 décembre.
+
 | Lot | Domaine | État au 16/12/2026 |
 |---|---|---|
 | 00 | Socle technique | Testé en solo |
