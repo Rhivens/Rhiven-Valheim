@@ -1,5 +1,10 @@
 # Historique
 
+## 2026-12-21 — État du profil hébergé
+
+- [Inventaire actuel des 44 paquets Gale](Modlists/LoadOrder.md). Les 15 paquets de la v0.2.0 restent aux mêmes versions. Le relevé inclut 29 paquets supplémentaires.
+- Test en jeu avec mot de passe rapporté par Fabien. Serveur dédié et profils Classic et HD simultanés à vérifier.
+
 ## 0.2.0 — 2026-12-16
 - Ajout de Jötunn 2.30.3, RtDBiomes 3.2.8, RtDLegends 1.4.5, RtDMythics 1.4.5, RtDOcean 2.3.5 et du patch HD RtDBiomes 1.2.0.
 - Remplacement du ConfigurationManager officiel 19.0.0 par Azus UnOfficial ConfigManager 19.5.0 : interface améliorée, commandes du personnage bloquées pendant son ouverture selon test utilisateur.
