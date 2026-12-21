@@ -64,3 +64,15 @@ Les onze candidats sont disponibles sur Hexium pour Gale. Leur présence ici ne 
 - [MyDirtyHoe](https://valheim.hexium.gg/mods/MagicMike/MyDirtyHoe) : terrassement et routes. Tester sur une copie du monde, sans les rivières expérimentales pour le premier essai.
 - [AzuContainerSizes](https://valheim.hexium.gg/mods/Azumatt/AzuContainerSizes) : change la capacité des conteneurs, contrairement à AzuCraftyBoxes. En réserve si le stockage vanilla devient trop juste.
 - [ReforgedPotential](https://valheim.hexium.gg/mods/Akuichi/ReforgedPotential) : en réserve ; le taux de réussite par défaut de 100 % à la Forge du potentiel modifie fortement l’équilibre.
+
+### Troisième lot du 21 décembre 2026 : construction et cuisine
+
+Quatre candidats disponibles sur Hexium pour Gale, non validés sur Valheim 1.0.32 avec RhiValheim. Ce lot ne modifie pas l’inventaire installé.
+
+**Lot construction : essais sur un monde jetable**
+- [BetterBuildMenu](https://valheim.hexium.gg/mods/MagicMike/BetterBuildMenu#fn-compat) : option côté client. Le changelog mentionne une mise à jour pour Valheim 1.0.32. Tester l’affichage des pièces d’Odin’s Hammer dans le marteau vanilla. Si SearsCatalog est présent, comparer les deux mods de menu séparément et vérifier que le menu du `keg hammer` de ValheimCuisine affiche toujours ses recettes ; ne pas supposer que BetterBuildMenu remplace ce rôle de SearsCatalog.
+- [Selective Free Build](https://valheim.hexium.gg/mods/Dwarf_Haven_Games/Selective_Free_Build) : côté client et serveur. Cibler les pièces répétitives via `NeverPay` (par identifiant de pièce) et configurer `PaidTags` pour laisser les autres catégories payantes, plutôt que garder la gratuité large par défaut. Sur le monde jetable, suivre le réglage multijoueur conseillé par l’auteur : modificateur de monde de construction sans coût activé et `GrantFreeBuild` désactivé. À deux, vérifier qu’une pièce gratuite ne coûte rien et ne rend rien au démontage, et qu’un atelier et une baliste restent payants.
+- [OdinArchitect](https://valheim.hexium.gg/mods/OdinPlus/OdinArchitect) : côté client et serveur. Tester ses pièces de construction avant intégration. Réactiver les règles de culture des jardinières pour garder la logique retenue avec SeedBed. Le nichoir et FeatherCollector couvrent tous deux la collecte de plumes ; aucun conflit technique établi.
+
+**Cuisine : essai séparé**
+- [HearthfirePizzeria](https://valheim.hexium.gg/mods/SmeagsMods/HearthfirePizzeria) : côté client et serveur, mêmes versions. Four distinct, sans modification de la liste de recettes du four vanilla. Aucun conflit avec ValheimCuisine identifié dans les fiches consultées, mais cohabitation et coop entre deux clients non validées. Sur une copie du monde, faire préparer et cuire une pizza par un joueur, la faire ramasser par l’autre, puis vérifier qu’une recette habituelle de ValheimCuisine fonctionne encore.
