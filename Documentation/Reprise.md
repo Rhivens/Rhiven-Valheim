@@ -1,6 +1,10 @@
 # Reprendre après interruption du chat
 
-## Reprise au 21 décembre 2026
+## Reprise au 22 décembre 2026
+
+**Prochain lot à préparer · 07B, construction et décoration.** Utiliser les sélections datées du 21 décembre avec Aurora. La liste générale sert de réserve. Aucun nouveau candidat 07B arrêté. Conserver la carte de test et la partie vanilla séparées.
+
+Quatre joueurs potentiels. Le dernier essai du lot 07A s’est terminé sans exception avec Selective Free Build désactivé. Garder ce réglage. Avant les ajouts de stockage, reproduire le test de prélèvement en construction payante et surveiller les avertissements d’inventaire du [journal](../CHANGELOG.md).
 
 Commencer par l’[inventaire actuel](../Modlists/LoadOrder.md) pour connaître les versions installées et le périmètre des tests. Comparer les nouveaux candidats à cette liste et consulter le [registre des décisions](Architecture.md) avant de constituer un lot. Vérifier les changements depuis le dernier relevé avec le profil Gale et les journaux disponibles.
 
