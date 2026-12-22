@@ -35,6 +35,9 @@ Aucune nouvelle sélection 07B arrêtée au 22 décembre. Partir de ces pistes ;
 - [AzuExtendedPlayerInventory](Documentation/Lot-09A-Inventaire.md) : sélection arrêtée ; vérifier inventaire, mort et reconnexion.
 - [ServerCharacters](Documentation/Serveur-ServerCharacters.md) : prioritaire avant la campagne, à valider avec les profils Classic et HD.
 
+### Administration de la partie coop
+- [ValheimAdminForge](https://valheim.hexium.gg/mods/Skitale/ValheimAdminForge) (0.5.0) : **retenu pour test**. Menu admin via `Insert` (modifiable), catalogue dynamique vanilla/moddé d’objets et créatures, spawn par nom/prefab, quantité/qualité/étoiles, téléportation et gestion du monde. Objectif : interventions exceptionnelles de l’hôte, pas de triche de progression. RhiValheim sera hébergé par Fabien depuis son PC de jeu (« Démarrer le serveur » / listen server), sans serveur dédié. Installer via le profil Gale, pas dans Steam ; l’hôte doit charger le mod côté serveur. Conserver `General/AllowNonAdminWindow = false` et les limites serveur, notamment `Server/AllowBossSpawn = false` par défaut. Essayer sur le monde de test : spawn d’un objet RtD, vérification que le joueur non-admin n’a pas accès aux actions, puis reconnexion. Vérifier si une installation chez les autres clients est nécessaire. Le journal d’audit dédié du mod n’est disponible que sur serveur dédié. Compatibilité 1.0.32 à confirmer.
+
 ## À étudier / en réserve
 
 ### Artisanat, agriculture, navigation
