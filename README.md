@@ -1,26 +1,25 @@
-# Rhiven-Valheim — RhiValheim
+# RhiValheim — Rhiven-Valheim
 
-Création et suivi d'un Full Overhaul coopératif de Valheim. **22 décembre 2026** — [Inventaire et état des tests](Modlists/LoadOrder.md) à jour jusqu’au lot 07A. Quatre joueurs potentiels au lancement. [Prochaine étape · lot 07B](Documentation/Reprise.md).
+Full Overhaul coopératif de Valheim 1.0.32 avec Gale. Une nouvelle campagne pour quatre joueurs potentiels ayant déjà 2 000 à 3 000 heures de jeu : exploration, magie, construction XXL, progression, PNJ, artisanat et immersion. Magie précoce, spécialisations sans classes rigides, difficulté stimulante sans sacs à PV, francisation et versions maîtrisées. Stabilité et cohérence avant quantité. Ne pas modifier le monde vanilla actuel (Mistlands).
 
-## Objectif
-Renouveler profondément l'expérience après 2 000 à 3 000 heures de jeu par joueur : monde, magie, construction XXL, exploration, donjons, progression, combat, PNJ, artisanat et immersion. Stabilité et cohérence avant quantité. Nouvelle campagne distincte de la partie vanilla actuelle (Mistlands).
+## Point de reprise · 22 décembre 2026
 
-## Référentiel
-- Valheim 1.0.32 (version cible rapportée).
-- Gale ; sources Hexium et Thunderstore, dépôts des auteurs pour les détails techniques.
-- RhivenLast 3.0 : archive historique, jamais une liste à reproduire mécaniquement.
-- RtD prioritaire ; Epic Loot écarté à ce stade ; Jewelcrafting exclu par préférence du groupe.
-- Tronc commun partagé, textures HD facultatives.
-- Tests par lots, pas par mod. Pas de mise à jour globale non contrôlée en cours de campagne.
+**Prochain lot : 07B — construction et décoration.** Les essais 07A sont documentés. Selective Free Build reste désactivé. Avant les mods de stockage, vérifier AzuCraftyBoxes en mode construction payante. Consulter les candidats pour préparer le lot suivant.
 
-## Documentation
-- [Feuille de route](ROADMAP.md)
-- [Historique](CHANGELOG.md)
-- [Décisions et candidats](Documentation/Architecture.md)
-- [Archive des 15 paquets de la v0.2.0](Modlists/v0.2.0.md)
-- [Configuration et sauvegardes](Configurations/README.md)
-- [Recettes et limites](Tests/2026-12-16.md)
-- [Profil d'hébergement vanilla distinct](Documentation/Server-Hosted.md)
-- [Reprise du projet](Documentation/Reprise.md)
+## Les cinq fichiers de référence
 
-Les documents du 16 décembre décrivent le point de départ. Pour les versions installées, consulter l’inventaire actuel. Aucun binaire tiers, sauvegarde de monde, identifiant de joueur ou journal brut n'est distribué.
+| Fichier | Ce qu’on y trouve |
+|---|---|
+| [README](README.md) | Tableau de bord, objectifs et prochaine étape |
+| [MODLIST](MODLIST.md) | Mods réellement présents, versions, état de validation |
+| [CANDIDATS](CANDIDATS.md) | Pistes à étudier, retenues pour test, en réserve ou écartées |
+| [JOURNAL](JOURNAL.md) | Historiques des tests, résultats, incidents et contrôles |
+| [CHANGELOG](CHANGELOG.md) | Ajouts effectifs, retraits et décisions retenues |
+
+## Méthode
+
+Comparer à la modlist avant de sélectionner un lot ; vérifier Hexium/Gale, les dépendances et la compatibilité. Tester par lots sur une copie du monde, analyser le log, exporter le profil, puis consigner les décisions. Ne pas mettre à jour globalement pendant une campagne. Chercher des nouveautés au lieu de reproduire mécaniquement RhivenLast 3.0 (75 paquets historiques). Classic et HD ont les mêmes versions et le même contenu ; seuls les visuels restent facultatifs.
+
+Les [fiches techniques](Documentation/) et [archives](Modlists/) restent disponibles depuis les documents correspondants. [Configuration et sauvegardes](Configurations/README.md). [État complet avant réorganisation du 22 décembre 2026](https://github.com/Rhivens/Rhiven-Valheim/tree/2a0e937fedbf820d8022b817a6213d8e82acc2c0).
+
+Aucun binaire tiers, sauvegarde de monde, identifiant de joueur ou journal brut n’est distribué.

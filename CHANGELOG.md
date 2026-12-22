@@ -1,32 +1,67 @@
-# Historique
+# Changelog — mods intégrés et décisions retenues
 
-## 22 décembre 2026 — Bilan des essais du 21 décembre
+Uniquement les modifications réellement effectuées ou retenues dans le profil de référence ; les essais, erreurs et diagnostics restent dans le [journal](JOURNAL.md). Les versions actives sont dans la [modlist](MODLIST.md). « Retenu en test » ne signifie pas validation multijoueur ou définitive.
 
-[Inventaire actualisé](Modlists/LoadOrder.md) · quatre joueurs potentiels au lancement.
+## 22 décembre 2026 — Intégrations du 21 décembre
 
-- **06B** — [VikingsForHire](Documentation/Lot-06B-Compagnons.md) retenu avec Companions et Factions. Objectif d’un compagnon par joueur. Recrutement effectif et plafond à confirmer.
-- **06C** — Mines fonctionnelles malgré des placements incomplets, dont 0/70 pour la première variante de mine de fer et 6/70 pour la seconde. Contrôler la répartition sur la carte finale et le renouvellement des minerais. Château d’Ancient Heart observé sur le sommet de repli.
-- **07A** — BetterBuildMenu, CorewoodFortified, OdinArchitect et PairedDrawbridges chargés. Selective Free Build désactivé après un essai comparatif sur le support de tannage en monde gratuit. Le coût maintenu par la catégorie `Crafting` est une explication plausible. Aucun conflit avec AzuCraftyBoxes démontré.
-- **Dernière session** — 35 avertissements, aucune erreur ni exception relevée. Neuf messages `Trying to add item to occupied slot -1, -1` après ouverture d’un coffre en bois et un `Failed to find rpc method 327122920` à l’ouverture d’un coffre des Prairies. Origine indéterminée.
+| Lot | Ajout observé (version) | Décision |
+|---|---|---|
+| 06B | VikingsForHire 1.6.9 | Noyau + Companions + Factions, un compagnon par joueur visé ; Settlement, Traders et World différés. |
+| 06C | OreMines 1.2.1 | Mines retenues en test, vérifier donjons et répartition. |
+| 06C | Content Ancient Cult 1.2.6 | Château retenu en test, intérieur à découvrir. |
+| 07A | BetterBuildMenu 1.1.10 | Retenu en test, option client. |
+| 07A | CorewoodFortified 1.2.10 | Retenu en test ; TurretRevamped non retenu. |
+| 07A | OdinArchitect 1.9.6 | Retenu en test ; conserver les règles de culture. |
+| 07A | PairedDrawbridges 0.2.1 | Retenu en test. |
 
-### Contrôle à prévoir avant les mods de stockage
+**Désactivé :** Selective Free Build, hors inventaire actif. Conserver ce réglage pour l’instant ([journal](JOURNAL.md)).
 
-Sur le monde de test, désactiver la gratuité du monde et du mode debug. Vider le bois de l’inventaire, déposer une quantité connue dans un coffre proche, puis comparer le stock avant et après construction et fabrication. Refaire à deux avec ouverture manuelle du coffre. Si Selective Free Build est réessayé, activer `LogDecisions` et vérifier les remboursements au démontage.
+## 21 décembre 2026 — Premier inventaire de 44 paquets
 
-## 2026-12-21 — État du profil hébergé
+Les 15 paquets de la v0.2.0 sont conservés aux mêmes versions. Le relevé suivant ajoute 29 paquets (date exacte de chaque ajout non établie) :
 
-- [Inventaire actuel des 44 paquets Gale](Modlists/LoadOrder.md). Les 15 paquets de la v0.2.0 restent aux mêmes versions. Le relevé inclut 29 paquets supplémentaires.
-- Test en jeu avec mot de passe rapporté par Fabien. Serveur dédié et profils Classic et HD simultanés à vérifier.
+- `ValheimModding-YamlDotNet-16.3.1`
+- `RustyMods-Seasonality-3.8.7`
+- `Willybach-Willybachs_HD_Seasonality-3.5.6`
+- `BarryWhite-ValPerfPatcher-1.0.32`
+- `Ivvty-WeatherOverhaul-1.5.0`
+- `ValheimModding-JsonDotNET-13.0.4`
+- `warpalicious-More_World_Locations_AIO-5.3.0`
+- `warpalicious-Procedural_Roads-1.4.4`
+- `Smoothbrain-DualWield-1.0.12`
+- `Smoothbrain-Evasion-1.0.5`
+- `Smoothbrain-Tenacity-1.0.5`
+- `Smoothbrain-Lumberjacking-1.0.7`
+- `Smoothbrain-Ranching-1.1.9`
+- `Smoothbrain-Sailing-1.1.12`
+- `Smoothbrain-PackHorse-1.0.5`
+- `Smoothbrain-Mining-1.1.7`
+- `Smoothbrain-Blacksmithing-1.3.6`
+- `Xutz-ValheimCuisine-2.3.7`
+- `Smoothbrain-Foraging-1.0.11`
+- `Smoothbrain-Exploration-1.0.5`
+- `Smoothbrain-Vitality-1.1.6`
+- `Smoothbrain-SmartSkills-1.0.3`
+- `Azumatt-Recipe_Description_Expansion-1.1.9`
+- `Azumatt-AAA_Crafting-2.1.12`
+- `Azumatt-AzuCraftyBoxes-1.8.28`
+- `Smoothbrain-Resurrection-1.0.15`
+- `Searica-DodgeShortcut-1.4.0`
+- `OdinPlus-OdinCampsite-1.6.7`
+- `BjornToGame-LivingVillages-0.35.26`
 
-## 0.2.0 — 2026-12-16
+Décisions : Seasonality de RustyMods plutôt que Seasons ; RtD prioritaire (Epic Loot écarté et Jewelcrafting exclu par préférence du groupe). LivingVillages et ProceduralRoads conservés ; LivingFactions et VikingSettlements écartés après essais. Classic et HD partagent le même gameplay ; visuels HD facultatifs ([fiche](Documentation/Profils-graphiques.md)). AzuCraftyBoxes conservé pour la fabrication depuis les coffres.
+
+## 0.2.0 — 16 décembre 2026
+
 - Ajout de Jötunn 2.30.3, RtDBiomes 3.2.8, RtDLegends 1.4.5, RtDMythics 1.4.5, RtDOcean 2.3.5 et du patch HD RtDBiomes 1.2.0.
-- Remplacement du ConfigurationManager officiel 19.0.0 par Azus UnOfficial ConfigManager 19.5.0 : interface améliorée, commandes du personnage bloquées pendant son ouverture selon test utilisateur.
-- Recette solo RhivenTest02 : 16 plugins chargés, zéro erreur/exception rapportée, 29 avertissements ; patch HD fonctionnel selon son contrôle interne.
-- Configurations RtD par défaut conservées. Export de profil recommandé, réalisation non confirmée.
-- Lot 02 à préparer ; Seasonality retenu, patch HD facultatif.
-- Reconstruction documentaire après blocage du chat ; aucune modification supplémentaire du jeu effectuée par cette opération.
+- ConfigurationManager officiel 19.0.0 remplacé par Azus UnOfficial ConfigManager 19.5.0.
+- Configurations RtD par défaut conservées. [Inventaire archivé](Modlists/v0.2.0.md).
 
-## 0.1.0 — 2026-12-16
-- Socle initial de neuf packages, monde RhivenTest et personnage de test.
-- 10 plugins chargés (8 du profil + 2 graphiques externes), aucune erreur/exception rapportée, 22 avertissements Unity.
-- ConfigurationManager officiel fonctionnel mais laisse passer les commandes du jeu ; remplacement décidé.
+## 0.1.0 — 16 décembre 2026
+
+Socle initial de neuf paquets et monde de test RhivenTest ; voir l’[inventaire v0.2.0](Modlists/v0.2.0.md) (lot 00).
+
+## Règle de mise à jour
+
+À chaque lot : ajouter uniquement les mods effectivement intégrés, noter versions, décisions et retraits/désactivations. Les candidats et tests ne sont pas des ajouts validés.
