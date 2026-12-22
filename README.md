@@ -1,9 +1,9 @@
 # Rhiven-Valheim — RhiValheim
 
-Création et suivi d'un Full Overhaul coopératif de Valheim. **21 décembre 2026** — [Inventaire actuel des 44 paquets Gale](Modlists/LoadOrder.md). Essai en jeu avec hébergement protégé par mot de passe.
+Création et suivi d'un Full Overhaul coopératif de Valheim. **22 décembre 2026** — [Inventaire et état des tests](Modlists/LoadOrder.md) à jour jusqu’au lot 07A. Quatre joueurs potentiels au lancement. [Prochaine étape · lot 07B](Documentation/Reprise.md).
 
 ## Objectif
-Renouveler profondément l'expérience après environ 2 000 heures de jeu en groupe : monde, magie, construction XXL, exploration, donjons, progression, combat, PNJ, artisanat et immersion. Stabilité et cohérence avant quantité. Nouvelle campagne distincte de la partie vanilla actuelle (Mistlands).
+Renouveler profondément l'expérience après 2 000 à 3 000 heures de jeu par joueur : monde, magie, construction XXL, exploration, donjons, progression, combat, PNJ, artisanat et immersion. Stabilité et cohérence avant quantité. Nouvelle campagne distincte de la partie vanilla actuelle (Mistlands).
 
 ## Référentiel
 - Valheim 1.0.32 (version cible rapportée).
