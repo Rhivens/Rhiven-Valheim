@@ -9,9 +9,18 @@ RtDBiomes, RtDLegends, RtDMythics, RtDOcean constituent le socle installé. RtDQ
 ## Graphismes
 Même monde et gameplay pour tous ; rendu personnel classique ou HD. Willybach HD, Badger HD Terrain et Willybach Terrain Tiles facultatifs, installés personnellement hors profil RhiValheim selon la conversation. Patch RtDBiomes HDValheim facultatif pour utilisateurs HD ; compatibilité sans HD à tester. Seasonality de RustyMods choisi, Seasons de shudnal écarté au profit de Rusty. Pack Willybach HD Seasonality facultatif, désactivable via Gale ; vérifier si ses modifications CFG persistent après désactivation. Ne pas présumer que le patch RtDBiomes HD est compatible avec Seasonality (sa description mentionnait ValheimSeasons de Morgnar).
 
-## Candidats non installés / non validés
+## Décisions du 22 décembre 2026
+
+L’[inventaire](../Modlists/LoadOrder.md) indique les versions retenues. Les listes du 21 décembre conservent les pistes et critères d’origine. Pour préparer le lot 07B, partir des sélections datées. CoreWoodPieces et RefinedStonePieces restent hors sélection.
+
+- **06B** — [VikingsForHire](Lot-06B-Compagnons.md) avec Companions et Factions. Settlement, Traders et World différés.
+- **06C** — OreMines et [Children of the Ancient Heart](Aventures-Ancient-Cult.md) retenus sur la carte de test.
+- **07A** — BetterBuildMenu, CorewoodFortified, OdinArchitect et [PairedDrawbridges](https://valheim.hexium.gg/mods/SmeagsMods/PairedDrawbridges) retenus en test. Installer la même version de PairedDrawbridges sur serveur et clients. Essayer deux ponts identiques face à face, d’abord vanilla puis OdinArchitect. La prise en charge des ponts CorewoodFortified reste incertaine.
+- **Selective Free Build** désactivé dans Gale. Les réglages proposés plus bas concernent un éventuel nouvel essai. Voir le [diagnostic](../CHANGELOG.md).
+
+## Pistes et critères de sélection
 - Exploration : Warpalicious More World Locations AIO, Underground Ruins, Forbidden Catacombs ; éviter doublons AIO et contrôler saturation des lieux avec RtD.
-- Donjons : [OreMines 1.2.1 (Hexium)](https://valheim.hexium.gg/mods/blacks7ar/OreMines) — **candidat à tester, non intégré**. Sur un monde jetable avec le socle actuel, tester en GodMode l’accès à une mine OreMines et à un donjon RtD, puis relire `LogOutput.log` pour les erreurs de génération ou d’entrée. L’alerte publiée vise RtDDungeons ; la coexistence avec RtDLegends reste à valider. Vérifier séparément l’effet du renouvellement du minerai sur la progression coopérative.
+- Donjons : [OreMines 1.2.1 (Hexium)](https://valheim.hexium.gg/mods/blacks7ar/OreMines) — **mines testées en jeu**. Sur un monde jetable avec le socle actuel, compléter le test par l’accès à un donjon RtD, puis relire `LogOutput.log` pour les erreurs de génération ou d’entrée. L’alerte publiée vise RtDDungeons ; la coexistence avec RtDLegends reste à valider. Vérifier séparément l’effet du renouvellement du minerai sur la progression coopérative.
 - Magie : Magic Supremacy, MagicPlugin, Wizardry, Rune Magic ; évaluer complémentarité avec RtDMythics avant installation.
 - Combat/compétences : Smoothbrain (Mining, Lumberjacking, Farming, Ranching, Cooking, Sailing, Foraging, Building, Vitality, Evasion, selon disponibilité), DualWield, Resurrection ; CreatureLevelAndLootControl et Valheim Legends à étudier.
 - PNJ : RenegadeVikings (hostiles, compagnons et marchands selon audit), VillageNPCs ; vérifier coexistence et réseau.
