@@ -1,5 +1,18 @@
 # Historique
 
+## 22 décembre 2026 — Bilan des essais du 21 décembre
+
+[Inventaire actualisé](Modlists/LoadOrder.md) · quatre joueurs potentiels au lancement.
+
+- **06B** — [VikingsForHire](Documentation/Lot-06B-Compagnons.md) retenu avec Companions et Factions. Objectif d’un compagnon par joueur. Recrutement effectif et plafond à confirmer.
+- **06C** — Mines fonctionnelles malgré des placements incomplets, dont 0/70 pour la première variante de mine de fer et 6/70 pour la seconde. Contrôler la répartition sur la carte finale et le renouvellement des minerais. Château d’Ancient Heart observé sur le sommet de repli.
+- **07A** — BetterBuildMenu, CorewoodFortified, OdinArchitect et PairedDrawbridges chargés. Selective Free Build désactivé après un essai comparatif sur le support de tannage en monde gratuit. Le coût maintenu par la catégorie `Crafting` est une explication plausible. Aucun conflit avec AzuCraftyBoxes démontré.
+- **Dernière session** — 35 avertissements, aucune erreur ni exception relevée. Neuf messages `Trying to add item to occupied slot -1, -1` après ouverture d’un coffre en bois et un `Failed to find rpc method 327122920` à l’ouverture d’un coffre des Prairies. Origine indéterminée.
+
+### Contrôle à prévoir avant les mods de stockage
+
+Sur le monde de test, désactiver la gratuité du monde et du mode debug. Vider le bois de l’inventaire, déposer une quantité connue dans un coffre proche, puis comparer le stock avant et après construction et fabrication. Refaire à deux avec ouverture manuelle du coffre. Si Selective Free Build est réessayé, activer `LogDecisions` et vérifier les remboursements au démontage.
+
 ## 2026-12-21 — État du profil hébergé
 
 - [Inventaire actuel des 44 paquets Gale](Modlists/LoadOrder.md). Les 15 paquets de la v0.2.0 restent aux mêmes versions. Le relevé inclut 29 paquets supplémentaires.
