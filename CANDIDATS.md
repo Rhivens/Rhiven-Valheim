@@ -47,6 +47,9 @@ Aucune nouvelle sélection 07B arrêtée au 22 décembre. Partir de ces pistes ;
 - [HearthfirePizzeria](https://valheim.hexium.gg/mods/SmeagsMods/HearthfirePizzeria) : côté client et serveur, mêmes versions. Four distinct, sans modification de la liste de recettes du four vanilla. Aucun conflit avec ValheimCuisine identifié dans les fiches consultées, mais cohabitation et coop entre deux clients non validées. Sur une copie du monde, faire préparer et cuire une pizza par un joueur, la faire ramasser par l’autre, puis vérifier qu’une recette habituelle de ValheimCuisine fonctionne encore.
 - [BaitMeBruh](Documentation/Lot-08-Peche.md) : pêche, chevauchements possibles avec RtDOcean et ValheimCuisine.
 
+### Performances locales (Classique / HD)
+- [ValheimPerformanceOptimizations](https://valheim.hexium.gg/mods/ontrigger/ValheimPerformanceOptimizations) (2.5.2) : **candidat à tester** en option, notamment pour les joueurs i5 / RTX 3050 / 16 Go. L’auteur autorise installation client, serveur ou les deux. Comparer les FPS à réglages et scènes identiques dans une grande base et en forêt, puis tester la connexion d’un client avec VPO sur la partie de Fabien sans VPO. `F8` bascule uniquement le moteur de rendu indirect en jeu (modifier la touche si RuneheimUI est retenu) ; pour décharger complètement le mod, désactiver dans Gale et redémarrer Valheim. Laisser le réglage expérimental de collision de terrain désactivé au départ. Vérifier la cohabitation avec ValPerfPatcher 1.0.32, conservé dans le socle : Fabien rapporte un chargement sensiblement plus rapide que ses anciens packs comparables. Pas de remplacement ni de gain garanti.
+
 ### Gameplay et interface
 - [RuneheimUI](https://valheim.hexium.gg/mods/Daytreee/RuneheimUI) (0.118.0) : candidat à tester dans un profil expérimental, seul comme solution de slots (sans AzuEPI), avec RuneheimCore. Pas de compatibilité AzuEPI confirmée. Vérifier équipements, mort/reconnexion, BetterBuildMenu, MinimalStatusEffects et AAA Crafting. Ne pas ajouter Runeheim QOL, qui chevauche plusieurs mods existants. Décider ensuite si l’interface remplace AzuEPI ou reste écartée.
 - [CDEV AdvancedArmorStand](https://valheim.hexium.gg/mods/CDEVx/CDEV_AdvancedArmorStand) : échange rapide des tenues ; client uniquement. À décider après le choix de l’interface/slots, compatibilité AzuEPI non documentée. Vérifier les pièces custom et l’absence de perte/duplication.
@@ -64,7 +67,7 @@ Aucune nouvelle sélection 07B arrêtée au 22 décembre. Partir de ces pistes ;
 - Magie : Magic Supremacy, MagicPlugin, Wizardry, Rune Magic ; vérifier la complémentarité avec RtDMythics.
 - Compétences : Smoothbrain Farming, Cooking, Building ; les autres compétences déjà présentes figurent dans la modlist. CreatureLevelAndLootControl et Valheim Legends à étudier.
 - PNJ : RenegadeVikings et VillageNPCs ; contrôler les doublons avec LivingVillages et VikingsForHire.
-- Visuels : ValheimVisualEnhanced, Custom Graphics, ValheimPerformanceOptimizations ; commencer par la réception Classic/HD.
+- Visuels : ValheimVisualEnhanced, Custom Graphics ; commencer par la réception Classic/HD.
 - QoL : AdventureBackpacks et alternatives ; éviter les chevauchements.
 - Underground Ruins et Forbidden Catacombs : anciennes pistes ; disponibilité Hexium non confirmée, éviter les doublons avec More World Locations AIO déjà présent.
 - Warfare, Monstrum : différés jusqu’à évaluation du contenu RtD.
