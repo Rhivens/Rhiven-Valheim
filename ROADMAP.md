@@ -1,6 +1,13 @@
 # Feuille de route
 
-Pour connaître les installations du 21 décembre, consulter l’[inventaire actuel des 44 paquets Gale](Modlists/LoadOrder.md). Le tableau et les notes ci-dessous décrivent la planification du 16 décembre.
+## Suivi au 22 décembre 2026
+
+- **06B et 06C** — Compagnons, factions, mines et château retenus en test. Vérifier le recrutement après Eikthyr et les donjons RtDLegends lors d’une prochaine sortie.
+- **07A** — Quatre ajouts conservés pour la construction. Selective Free Build reste désactivé.
+- **07B** — Préparer le prochain lot de construction et décoration avec les candidats datés du [registre](Documentation/Architecture.md). Comparer à l’[inventaire actuel](Modlists/LoadOrder.md) avant installation.
+- **Stockage et coopération** — Tester AzuCraftyBoxes en mode payant avant d’ajouter des mods de stockage. Finaliser le YAML en fin de sélection.
+
+## Archive du 16 décembre 2026
 
 | Lot | Domaine | État au 16/12/2026 |
 |---|---|---|
