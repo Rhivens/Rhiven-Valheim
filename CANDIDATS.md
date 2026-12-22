@@ -5,7 +5,7 @@ Dernier point : 22 décembre 2026. **Cette liste n’est pas une modlist.** Vér
 - **Retenu pour test** : décision prise, installation encore non confirmée.
 - **À étudier / en réserve** : proposition, pas une décision d’intégration.
 - **Écarté / différé** : ne pas installer sans nouvelle décision.
-- Pour chaque candidat retenu, utiliser Hexium/Gale, relever versions et dépendances, puis documenter les tests dans le [journal](JOURNAL.md). Une fois ajouté au profil, retirer son entrée de la file active, reporter la version dans la modlist et la décision dans le [changelog](CHANGELOG.md).
+- Pour chaque candidat retenu, utiliser Gale (catalogues Hexium et Thunderstore), relever la source, les versions et les dépendances, puis documenter les tests dans le [journal](JOURNAL.md). Une fois ajouté au profil, retirer son entrée de la file active, reporter la version dans la modlist et la décision dans le [changelog](CHANGELOG.md).
 
 ## Prochain lot 07B — construction et décoration
 
@@ -14,6 +14,7 @@ Dernier point : 22 décembre 2026. **Cette liste n’est pas une modlist.** Vér
 ### Construction et rangement
 - [AlfarBuildPieces](https://valheim.hexium.gg/mods/MonkeyMagicMan/AlfarBuildPieces) (1.0.0) : 159 pièces d'inspiration elfique, matériaux de fabrication vanilla, portail circulaire et pont-levis. Tester l'accrochage, la stabilité et les coûts, puis le portail avec le futur lot XPortalNetworks et le pont avec les autres mods. Matériaux vanilla ne signifie pas textures vanilla.
 - [ChestSnapping](https://valheim.hexium.gg/mods/KydlDev/ChestSnapping) (2.1.3, client facultatif) : 14 points d'accrochage, coffres alignés. KydlCore 1.2.3 requis. Tester les coffres vanilla et moddés, notamment ceux de CorewoodFortified ; vérifier l'empilement et la persistance chez un joueur sans le mod.
+- [Plateautem](https://thunderstore.io/c/valheim/p/Erkle64/Plateautem) (Erkle64, 0.4.3, Thunderstore) : **retenu pour test**. Le fameux totem de terrassement à la boule bleue utilisé dans les anciens packs. Alimentation en bois/résine/charbon, pierre pour relever, houe et pioche pour niveler à la hauteur du totem. La 0.4.0 a été adaptée à Valheim 1.0. Son [code 0.4.3](https://github.com/erkle64/ValheimMods/blob/HEAD/Plateautem/Plugin.cs) exige le mod chez tous les joueurs : intégrer via Gale, même version chez l'hôte et les amis, pas de DLL placée à part dans Steam. Essayer sur un terrain jetable, hors de la base, et confirmer la persistance du nivellement en coop. Gale prend en charge les deux catalogues ([changelog officiel](https://github.com/Kesomannen/gale/blob/master/CHANGELOG.md)) ; vérifier l'export et la réimportation du profil mixte avant diffusion.
 - [RavenwoodDwarvenKingdoms](https://valheim.hexium.gg/mods/JamesJonesTV/RavenwoodDwarvenKingdoms) (1.1.0) : ponts, tours, piliers, passerelles et montagne visitable. Certaines pièces dérogent aux règles de stabilité ; vérifier le comportement et les performances d'un grand pont. Version actuelle sans Ravenwood Currency annoncé ; ne pas accepter une mise à jour qui imposerait cette monnaie.
 - [RavenwoodVikingHouses](https://valheim.hexium.gg/mods/JamesJonesTV/RavenwoodVikingHouses) (7.7.8) : maisons vikings, remparts, portes, ponts. Alternative autonome à RavenwoodPieces ; **ne pas cumuler**.
 
