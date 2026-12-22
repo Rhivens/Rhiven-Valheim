@@ -1,8 +1,8 @@
 # RhiValheim — Inventaire de référence (Load Order)
 
-**21 décembre 2026 · Valheim 1.0.32 · 44 paquets Gale**
+**22 décembre 2026 · Valheim 1.0.32 · 44 paquets de départ et 7 ajouts retenus en test**
 
-Fabien a déclaré ces paquets installés et testés en jeu, serveur démarré avec mot de passe depuis le jeu. La validation sur serveur dédié, la connexion simultanée de clients Classic et HD et la stabilité en campagne restent à vérifier.
+Fabien a déclaré les 44 premiers paquets installés et testés en jeu, serveur démarré avec mot de passe depuis le jeu. La validation sur serveur dédié, la connexion simultanée de clients Classic et HD et la stabilité en campagne restent à vérifier.
 
 Les numéros reprennent l’ordre de la liste fournie. Ils ne fixent aucune priorité de chargement. Pour connaître les plugins effectivement chargés et leur ordre d’initialisation, consulter les lignes `Loading` du `LogOutput.log` de la session. Un paquet peut contenir plusieurs DLL. Cette liste documentaire ne remplace pas un export Gale.
 
@@ -57,6 +57,22 @@ Les numéros reprennent l’ordre de la liste fournie. Ils ne fixent aucune prio
 | 43 | `OdinPlus-OdinCampsite-1.6.7` | Campement et couchage |
 | 44 | `BjornToGame-LivingVillages-0.35.26` | Villages, quêtes et attributs |
 
+## Ajouts observés en jeu le 21 décembre
+
+Les lignes 45 à 51 prolongent le relevé initial avec les noms et versions des journaux BepInEx. Un export Gale actualisé reste nécessaire pour confirmer le total actif et les identifiants de distribution. Les 54 plugins annoncés au dernier lancement ne correspondent pas à 54 paquets Gale.
+
+| N° | Mod et version | Lot et état |
+|---|---|---|
+| 45 | Worobeyko · VikingsForHire 1.6.9 | [06B](../Documentation/Lot-06B-Compagnons.md) · noyau, Companions et Factions. Recrutement à confirmer après Eikthyr. |
+| 46 | blacks7ar · OreMines 1.2.1 | 06C · mines testées. Accès à un donjon RtDLegends à vérifier. |
+| 47 | Hypnogoogic · Content Ancient Cult 1.2.6 | [06C](../Documentation/Aventures-Ancient-Cult.md) · château observé, intérieur à découvrir. |
+| 48 | MagicMike · BetterBuildMenu 1.1.10 | 07A · menu chargé, vérifier les marteaux spécialisés. |
+| 49 | MagicMike · CorewoodFortified 1.2.10 | 07A · chargé, tester la baliste en coopération. |
+| 50 | OdinPlus · OdinArchitect 1.9.6 | 07A · chargé, vérifier les jardinières. |
+| 51 | SmeagsMods · PairedDrawbridges 0.2.1 | 07A · chargé, tester les deux rives avec deux joueurs. |
+
+**Désactivé dans Gale, hors décompte** — Selective Free Build. Voir le [bilan des tests](../CHANGELOG.md) avant réactivation.
+
 ## Contrôles avant ajout
 
 | Domaine | Points à comparer et essai ciblé |
@@ -71,6 +87,6 @@ Les numéros reprennent l’ordre de la liste fournie. Ils ne fixent aucune prio
 ## Périmètre et suivi
 
 - Les installations manuelles dans le répertoire Steam, notamment HDValheimTextures et ValheimHDTerrain signalées précédemment, sont hors décompte. Relever leurs versions séparément pour reproduire le rendu HD.
-- Les décisions de test ne valent pas installation. Par exemple, [VikingsForHire](../Documentation/Lot-06B-Compagnons.md), [AzuEPI](../Documentation/Lot-09A-Inventaire.md) et [ServerCharacters](../Documentation/Serveur-ServerCharacters.md) ne figurent pas dans cette liste.
+- Les décisions de test ne valent pas installation. Par exemple, [AzuEPI](../Documentation/Lot-09A-Inventaire.md) et [ServerCharacters](../Documentation/Serveur-ServerCharacters.md) ne figurent pas dans cette liste.
 - Avant chaque lot, comparer l’export Gale à cette table par auteur, nom et version. Relever les ajouts, retraits, désactivations, changements de version et de configuration.
 - Après chaque changement du profil de référence, mettre à jour ce fichier et le [journal](../CHANGELOG.md) dans Git. Noter la date, le périmètre du test, les anomalies et les vérifications restantes. Conserver les essais isolés dans la documentation jusqu’à leur intégration.
