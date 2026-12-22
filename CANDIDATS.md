@@ -9,11 +9,29 @@ Dernier point : 22 décembre 2026. **Cette liste n’est pas une modlist.** Vér
 
 ## Prochain lot 07B — construction et décoration
 
-Aucune nouvelle sélection 07B arrêtée au 22 décembre. Partir de ces pistes ; ne pas réinstaller les mods du lot 07A.
+**Sélection validée pour test le 22 décembre 2026**, non encore installée. Garder OdinArchitect, CorewoodFortified, BetterBuildMenu et PairedDrawbridges du lot 07A ; ne pas les réinstaller. Aucune nouvelle monnaie. Les pièces nouvelles doivent être disponibles à tous les joueurs, quels que soient leurs réglages graphiques.
 
-- [FineWoodFurnitures](https://valheim.hexium.gg/mods/blacks7ar/FineWoodFurnitures) : mobilier pour les bases ; ne pas cumuler avec `FineWoodPieces`, signalé incompatible par Hexium.
-- Autres pistes historiques à vérifier sur Hexium : OdinsKingdom, Ravenwood (Pieces, DwarvenKingdoms, Rome, BalrondPieces), PotteryBarn, RustyBuildPieces, MoreGatesExtended, Templeton Temples, HammerTime, AdvancedTerrainModifiers, Plateautem.
-- SearsCatalog : option de menu concurrente de BetterBuildMenu, pas à cumuler sans vérification ; contrôler le keg hammer de ValheimCuisine.
+### Construction et rangement
+- [AlfarBuildPieces](https://valheim.hexium.gg/mods/MonkeyMagicMan/AlfarBuildPieces) (1.0.0) : 159 pièces d'inspiration elfique, matériaux de fabrication vanilla, portail circulaire et pont-levis. Tester l'accrochage, la stabilité et les coûts, puis le portail avec le futur lot XPortalNetworks et le pont avec les autres mods. Matériaux vanilla ne signifie pas textures vanilla.
+- [ChestSnapping](https://valheim.hexium.gg/mods/KydlDev/ChestSnapping) (2.1.3, client facultatif) : 14 points d'accrochage, coffres alignés. KydlCore 1.2.3 requis. Tester les coffres vanilla et moddés, notamment ceux de CorewoodFortified ; vérifier l'empilement et la persistance chez un joueur sans le mod.
+- [RavenwoodDwarvenKingdoms](https://valheim.hexium.gg/mods/JamesJonesTV/RavenwoodDwarvenKingdoms) (1.1.0) : ponts, tours, piliers, passerelles et montagne visitable. Certaines pièces dérogent aux règles de stabilité ; vérifier le comportement et les performances d'un grand pont. Version actuelle sans Ravenwood Currency annoncé ; ne pas accepter une mise à jour qui imposerait cette monnaie.
+- [RavenwoodVikingHouses](https://valheim.hexium.gg/mods/JamesJonesTV/RavenwoodVikingHouses) (7.7.8) : maisons vikings, remparts, portes, ponts. Alternative autonome à RavenwoodPieces ; **ne pas cumuler**.
+
+Les deux Ravenwood recommandent Legacy Build Menu ou AAA Build Menu en 1.0 : tester d'abord tous leurs onglets et pièces avec BetterBuildMenu déjà en place, sans installer deux gestionnaires de menu concurrents.
+
+### Collection Moonforged — même lot d’essais
+Les quatre fiches Hexium indiquent Jötunn comme seule dépendance supplémentaire, compatible avec la version 2.30.3 présente. Contenu commun aux profils Classique/HD, pas de monnaie supplémentaire.
+- [MoonforgedBuildPieces](https://valheim.hexium.gg/mods/Caenos/MoonforgedBuildPieces) (2.0.5) : bois sculpté, runes, vitraux, arches et pièces structurelles. Vérifier onglets, accrochage et textures.
+- [MoonforgedLightsAndDecor](https://valheim.hexium.gg/mods/Caenos/MoonforgedLightsAndDecor) (1.0.8) : décoration, meubles, lumières et couleurs persistantes synchronisées. Vérifier couleurs après reconnexion, foyers avec BreatheEasy et performances/ombres avec WiresShadows.
+- [MoonforgedGatesAndFences](https://valheim.hexium.gg/mods/Caenos/MoonforgedGatesAndFences) (1.1.3) : portes, portails décoratifs, clôtures et portes-fenêtres assortis aux arches de BuildPieces. Vérifier ouverture, collisions et accrochage.
+- [MoonforgedBells](https://valheim.hexium.gg/mods/Caenos/MoonforgedBells) (1.0.0) : cinq cloches animées, recettes avec ressources vanilla, contrôleur sonore. Commencer sans sonnerie automatique (`PlayerDetection = false`) ; vérifier le son et les animations à deux joueurs.
+
+Essai 07B : sur monde jetable, poser quelques pièces représentatives de chaque pack, examiner le menu, les recettes, les collisions et la console. Comparer les pièces adjacentes aux textures Willybach dans les deux profils ; aucun ajustement automatique des textures personnalisées n'est garanti. Si le lot est satisfaisant, le chantier construction peut être clôturé.
+
+### Réserve de construction (pas de nouveaux ajouts prévus sauf besoin)
+- [FineWoodFurnitures](https://valheim.hexium.gg/mods/blacks7ar/FineWoodFurnitures) : ancien candidat, mobilier ; ne pas cumuler avec `FineWoodPieces`, signalé incompatible par Hexium.
+- Pistes historiques non sélectionnées : OdinsKingdom, Ravenwood (Pieces, Rome), PotteryBarn, RustyBuildPieces, MoreGatesExtended, Templeton Temples, HammerTime, AdvancedTerrainModifiers, Plateautem.
+- SearsCatalog : concurrent de BetterBuildMenu ; vérifier le keg hammer de ValheimCuisine.
 - CoreWoodPieces et RefinedStonePieces : hors sélection actuelle.
 
 ## Retenus pour des prochains essais
@@ -76,6 +94,8 @@ Aucune nouvelle sélection 07B arrêtée au 22 décembre. Partir de ces pistes ;
 
 ## Écartés / différés explicitement
 
+- Ravenwood Currency et les packs qui l'imposent : [RavenHeim](https://valheim.hexium.gg/mods/JamesJonesTV/RavenHeim), [Gallery](https://valheim.hexium.gg/mods/JamesJonesTV/Gallery), [Interiors](https://valheim.hexium.gg/mods/JamesJonesTV/Interiors), [Exteriors](https://valheim.hexium.gg/mods/JamesJonesTV/Exteriors) et RavenwoodBalrondPieces 2.0.0 ([changelog auteur](https://thunderstore.io/c/valheim/p/JamesJonesTV/RavenwoodBalrondPieces/)). Pas de nouvelle monnaie ni de filière d'échange pour construire ; ne pas contourner en installant une ancienne version.
+- [ClassTrinkets](https://valheim.hexium.gg/mods/JamesJonesTV/ClassTrinkets) (2.0.0) : écarté ; 8 spécialisations × 6 rangs, bonus fixes non réglables par config et cumulables avec autres équipements/aliments. Recettes seules configurables. Conserver l'équilibre Smoothbrain, LivingVillages et RtDMythics sans nouvelle progression parallèle.
 - [BodyValkyrReplacer](https://valheim.hexium.gg/mods/RIBE/BodyValkyrReplacer) : hors sélection du pack partagé pour l’instant, réupload tiers dont l’autorisation n’est pas établie ([auteur original](https://www.nexusmods.com/valheim/mods/4145)). Ajustement des armures custom RtD non confirmé.
 - [SeedBed](https://valheim.hexium.gg/mods/blacks7ar/SeedBed) : conserver les contraintes de culture et de biome.
 - [BetterStations](https://valheim.hexium.gg/mods/blacks7ar/BetterStations) : conserver AzuCraftyBoxes seul pour l’atelier ; pas de conflit technique établi.
