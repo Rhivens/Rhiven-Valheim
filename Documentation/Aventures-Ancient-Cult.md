@@ -1,8 +1,8 @@
 # Aventures et donjons — Children of the Ancient Heart
 
-**Candidat prioritaire** · 21 décembre 2026 · [Content Ancient Cult sur Hexium](https://valheim.hexium.gg/mods/Hypnogoogic/Content_Ancient_Cult) · Hypnogoogic · Version examinée 1.2.6
+**Retenu en test** · 21 décembre 2026 · [Content Ancient Cult sur Hexium](https://valheim.hexium.gg/mods/Hypnogoogic/Content_Ancient_Cult) · Hypnogoogic · Version examinée 1.2.6
 
-Le château unique des Montagnes, les énigmes et le donjon de douze étages offrent au groupe une expédition à préparer et à découvrir ensemble. Installation en attente d’évaluation.
+Le château unique des Montagnes, les énigmes et le donjon de douze étages offrent au groupe une expédition à préparer et à découvrir ensemble. Le 21 décembre, chargement confirmé et château observé de jour et de nuit. Faute de sommet assez large, le mod a choisi le plus haut. Le sentier est visible, certaines marches semblent détachées du terrain. Un coffre vide a été regarni automatiquement. Sur la carte définitive, vérifier le chemin et l’entrée. L’intérieur reste à découvrir en groupe.
 
 ## Points à vérifier
 
