@@ -2,6 +2,53 @@
 
 Ce fichier centralise les observations, anomalies et tests à poursuivre, positifs comme négatifs. Pour les ajouts effectivement retenus, consulter le [changelog](CHANGELOG.md). Les fiches techniques liées restent les références détaillées.
 
+## 23 décembre 2026 — Lots 08D à 08G et bilan
+
+### Lot 08D — Confort
+- AutomaticFuel 1.6.5 (TastyChickenLegs, Thunderstore), Fermenting 1.1.8, FoodDurationMultiplier 1.1.7 et SleepSkip 1.3.2 chargés. 77 plugins ; aucun échec ni erreur, 134 avertissements.
+- AutomaticFuel remplace BreatheEasy/EternalFires : viser torches, braseros, feux et foyers permanents ; production (fonderies, cuisson) toujours avec consommation normale ou alimentation depuis les coffres si décidée. Contrôler ServerSync et fonctionnement après reconnexion. Fermenting et FoodDurationMultiplier : gains modérés, pas de nouveau système de potions. SleepSkip : vote à deux.
+
+### Lot 08E — Transport et catégories
+- CraftyCartsRemake 3.2.4, BoatAdditions 1.4.5, DestroyIt 1.0.6 chargés ; premier essai 80 plugins, 8 erreurs identiques `NullReferenceException`, chaîne `Sailing.IncreaseHealth.Prefix → WearNTear.Awake → PieceManager.BuildPiece.SnapshotPiece` lors des aperçus au menu. Désactivation de Sailing seule : aucun message rouge au menu, puis bateaux et chariots fonctionnels en jeu. Sailing retiré ; aucun besoin d'un autre mod de navigation à ce stade. Tester l'ancrage et les déplacements avec RtDOcean en coop, destruction ciblée avec DestroyIt hors base.
+- Fabien confirme que les chariots puisent dans les coffres via AzuCraftyBoxes. Garder construction payante.
+- BetterBuildMenu 1.1.10 affichait 992 pièces sous Crafty Carts, dont des murs vanilla. Sans BetterBuildMenu, classement normal. BetterBuildMenu retiré ; le conflit se manifeste avec le lot des chariots, pas de faute exclusive attribuée à un seul mod.
+
+### Lot 08F — Utilitaires
+- AAABuildMenu 1.0.6 : catégories correctes, remplace BetterBuildMenu ; Low Health Indicator 1.3.0 : alerte et battements de cœur testés et appréciés.
+- ValheimAdminForge 0.5.0 : `Insert` pour ouvrir/fermer, catalogue dynamique fonctionnel (objets vanilla et moddés), spawn confirmé. Configuration confirmée par Fabien : `General/AllowNonAdminWindow = false` ; conserver les limites et interdiction boss par défaut. Tester avec un non-admin sur la partie hébergée et vérifier refus effectif des commandes, pas seulement la visibilité de la fenêtre.
+- Log : 81 plugins, 0 échec, 140 avertissements, 3 erreurs. Deux liées à l'interface Forge `ExitGUIException: GUILayout: Mismatched LayoutGroup.repaint` puis `GUIClips` ; troisième à la fermeture, `VariaChestFocus.Gui.ChestColorPicker.Cancel` lors de la destruction de l'interface. Pas de reproduction de l'erreur Forge au lot suivant. Son diagnostic interne indique bindings OK, avertissement version réseau du jeu 42 contre 40 dernière vérifiée par l'auteur. À surveiller en coop ; aucune action réseau nécessaire.
+- Recycle N Reclaim écarté : préférence du groupe pour l'Oblitérateur vanilla.
+
+### Lot 08G — Terrassement et mobilier
+- MyDirtyHoe 2.4.9 : aplatissement et rampes testés positivement, PlantEasily détecté et grille de plantation désactivée automatiquement. Conserver coûts de ressources, éviter rivières/cascades/moats expérimentaux avant tests séparés, vérifier les réglages Classic/HD et le chevauchement de raccourcis Alt+H (Low Health et textures de la houe).
+- Plateautem 0.4.3 déjà chargé depuis 07B : fonctionnement confirmé avec bois, pierre, houe et pioche. Mise à niveau réelle observée dans le log. Placer à la hauteur voulue, sélectionner carburant puis pierres via les numéros de barre rapide, maintenir E pour remplir, insérer pioche (creuser) et houe (remblayer) ; touche * du pavé numérique pour éjecter les pierres. Vérifier nivellement et récupération des outils après reconnexion.
+- Dernier log : **83 plugins chargés, 0 échec, 138 avertissements, 1 erreur** à la fermeture (VariaChestFocus, identique au lot 08F). Aucun nouvel incident identifié pendant le terrassement ; Forge utilisé pour une pioche sans reproduire son erreur graphique. Continuer à surveiller VariaChestFocus à la fermeture et en coop.
+- DarkWoodFurnitures 1.0.3 chargé par erreur. Fabien l'a retiré et installé FineWoodFurnitures à 11 h 44 ; prochain lancement à contrôler (version réelle, catégorie, pièces et recettes). Ne pas installer FineWoodPieces en parallèle.
+
+## 22 décembre 2026 — Lots 07B à 08C
+
+### Lot 07B — Construction
+- Premier essai : 62 plugins chargés, 1 échec, 21 avertissements. KydlCore absent après nettoyage d'installations en double Hexium/Thunderstore ; ChestSnapping exige KydlCore >=1.2.3. RavenwoodVikingHouses : exceptions ReflectionTypeLoadException autour d'ElevatorSwitch et instanciations échouées.
+- RavenwoodVikingHouses retiré définitivement : les avertissements ElevatorSwitch disparaissent. Sans ChestSnapping/KydlCore, 61 plugins, 0 échec/erreur, 37 avertissements (dont 25 de police). Réinstallation de ChestSnapping 2.1.3 et KydlCore 1.2.3 depuis Hexium uniquement ; 63 chargés, 0 échec/erreur, 26 avertissements. Accrochage testé en jeu OK. Garder le couple validé plutôt que mélanger les catalogues.
+- Alfar, RavenwoodDwarvenKingdoms, Moonforged (4 modules), Plateautem chargés ; Fabien a essayé plusieurs pièces et apprécie Moonforged. Tester ensuite ponts, collisions, cloches, couleurs, stabilité et textures en coop. Pas d'ajout de Ravenwood Currency.
+
+### Lot 08A — Stockage
+- MultiUserChest 0.6.2, VariaChestFocus 0.1.23 et OdinsFoodBarrels 1.4.2 chargés : 66 plugins, 0 échec/erreur, 137 avertissements (police LiberationSans principalement). Six avertissements de slot occupé déjà observés avant ce lot, conflit non démontré.
+- VariaChestFocus : tri solo confirmé. Coffre de dépôt non filtré, destinations filtrées par catégorie ou objets épinglés, priorité et surplus. Un coffre sans filtre peut recevoir les objets restants. Tri de zone sur demande Shift+H ; éviter le cumul avec AzuAutoStore. Vérifier à deux joueurs, avec coffre plein/ouvert, objet vanilla/moddé, exactitude des quantités et persistance après reconnexion ; finaliser le YAML AzuCraftyBoxes avec les conteneurs retenus.
+
+### Lot 08B — Élevage et collecteurs
+- OdinsHares 1.3.4, AutoFeedRedux 2.0.16, TarCollector/GuckCollector 1.1.9 chargés : 70 plugins, 0 échec/erreur, 155 avertissements (police, rigidbodies cinématiques et slot occupé). Lièvres observés ; fonction d'élevage/nourrissage et récolte des collecteurs à vérifier en coop.
+- FeatherCollector retiré de la sélection pour garder le nid vanilla.
+
+### Lot 08C — Portails et carte
+- XPortalNetworks 2.0.18, ServerSideMap 1.3.14.0, TeleportCreatures 0.4.0 chargés : 73 plugins, 0 échec/erreur, 160 avertissements. Portails distants fonctionnels en solo ; fichier de carte créé et sauvegardé. Vérifier synchronisation de la carte et transfert d'un animal apprivoisé avec un pote ; ne pas ajouter TeleportEverything pour ce seul besoin.
+- Le premier test métal était biaisé par le modificateur monde autorisant tous les objets. Test du 23/12 en mode normal : portail bois vanilla bloque correctement le métal ; le portail circulaire bleu Alfar (`alfar_portal_ring`) le permet, pas de réglage correspondant identifié dans son CFG. Fabien garde Alfar : règle collective d'interdiction minerais/métal/lingots pour préserver les expéditions maritimes, même lorsqu'un portail spécial le permet. Configurer TeleportCreatures pour montures/animaux apprivoisés uniquement, pas d'ennemis/donjons ; politique `odinplus.TeleportCreatures.server.yml`. Tester en coop avec XPortalNetworks.
+
+### Préparation de la campagne
+- Règles : progression normale, ressources découvertes, construction payante, AzuCraftyBoxes pour éviter les allers-retours aux coffres. Intervention administrative ponctuelle pour les très grands chantiers avec des ressources déjà découvertes, pas de spawn pour sauter un biome ou débloquer des recettes.
+- Classement de seeds après comparaison d'environ 25 : 1. ZtgnXdEbzw ; 2. htEF4sU4LC ; 3. rPRFDQDA8Q ; 4. EQ3 ; 5. tSEBJQYhef (départ plus loin du rivage). Priorité grande île de départ, parcelle relativement plane et côte avec grande baie. Repérage à réaliser après gel du pack ; pas de mod de génération de continents supplémentaire.
+- Hôte local (PC de jeu), groupe PC sans crossplay requis. Profils Classic/HD, mêmes mods gameplay. Aucune validation coop complète de ces lots encore acquise. Export/réimport Gale sur profil propre, réglages synchronisés et essais des deux profils avant lancement.
+
 ## 22 décembre 2026 — Bilan des essais du 21 décembre
 
 [Inventaire actualisé](MODLIST.md) · quatre joueurs potentiels au lancement.

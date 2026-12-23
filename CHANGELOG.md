@@ -2,6 +2,33 @@
 
 Uniquement les modifications réellement effectuées ou retenues dans le profil de référence ; les essais, erreurs et diagnostics restent dans le [journal](JOURNAL.md). Les versions actives sont dans la [modlist](MODLIST.md). « Retenu en test » ne signifie pas validation multijoueur ou définitive.
 
+## 23 décembre 2026 — Lots 07B à 08G
+
+**Ajouts effectifs et retenus en solo / installés pour test** (versions et précision de validation dans [MODLIST](MODLIST.md)) :
+
+| Lot | Ajouts |
+|---|---|
+| 07B | AlfarBuildPieces 1.0.0, ChestSnapping 2.1.3 + KydlCore 1.2.3, RavenwoodDwarvenKingdoms (DLL 1.0.9), Moonforged Build Pieces 2.0.5, Lights and Decor 1.0.8, Gates and Fences 1.1.3, Bells 1.0.0, Plateautem 0.4.3 |
+| 08A | MultiUserChest 0.6.2, VariaChestFocus 0.1.23, OdinsFoodBarrels 1.4.2 |
+| 08B | OdinsHares 1.3.4, AutoFeedRedux 2.0.16, TarCollector 1.1.9, GuckCollector 1.1.9 |
+| 08C | XPortalNetworks 2.0.18, ServerSideMap 1.3.14.0, TeleportCreatures 0.4.0 |
+| 08D | AutomaticFuel 1.6.5, Fermenting 1.1.8, FoodDurationMultiplier 1.1.7, SleepSkip 1.3.2 |
+| 08E | CraftyCartsRemake 3.2.4, BoatAdditions 1.4.5, DestroyIt 1.0.6 |
+| 08F | AAABuildMenu 1.0.6, Low Health Indicator 1.3.0, ValheimAdminForge 0.5.0 |
+| 08G | MyDirtyHoe 2.4.9 ; FineWoodFurnitures installé après dernier log, contrôle au prochain lancement |
+
+**Mises à jour observées** : ValPerfPatcher 1.0.34 et WeatherOverhaul 1.5.2.
+
+**Retraits et exclusions :**
+- RavenwoodVikingHouses retiré (exceptions ElevatorSwitch) ; pas de packs imposant Ravenwood Currency ni ClassTrinkets.
+- Sailing 1.1.12 retiré après essai comparatif ; BoatAdditions conservé.
+- BetterBuildMenu 1.1.10 retiré, remplacé par AAABuildMenu qui corrige le classement observable avec CraftyCarts.
+- DarkWoodFurnitures 1.0.3 désinstallé (sélection erronée), remplacé par FineWoodFurnitures, à contrôler.
+- FeatherCollector écarté (nid vanilla préféré), Recycle N Reclaim écarté (Oblitérateur vanilla préféré).
+- BreatheEasy/EternalFires écartés au profit d'AutomaticFuel. Selective Free Build reste désactivé.
+
+**Décisions de jeu** : construction payante, progression naturelle par les recettes découvertes, conservation du transport maritime de minerais et métaux/lingots. Les portails spéciaux permettant le métal ne changent pas la règle de groupe. AdminForge réservé aux interventions et grands chantiers collectifs avec ressources déjà découvertes, jamais pour sauter les étapes de progression ; maintenir l'accès non-admin désactivé. Tri des coffres sur demande avec VariaChestFocus, pas de cumul d'autostorage sans besoin. Formation des profils Classic/HD en attente des essais coop.
+
 ## 22 décembre 2026 — Intégrations du 21 décembre
 
 | Lot | Ajout observé (version) | Décision |
