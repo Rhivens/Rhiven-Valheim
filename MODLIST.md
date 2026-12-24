@@ -1,14 +1,14 @@
-# RhiValheim — Modlist réelle
+# RhivenHeim 5.0 — Modlist réelle
 
-**23 décembre 2026 · Valheim 1.0.32 · relevé actualisé des lots 07B à 08G**
+**24 décembre 2026 · Valheim 1.0.32 · profil Gale RhivenHeim 5.0**
 
-Dernier log : 83 plugins chargés, 0 échec, 1 erreur à la fermeture. Le relevé recoupe les 44 paquets historiques, les logs du 22–23 décembre et les confirmations de Fabien. Un export Gale actualisé reste nécessaire pour confirmer le total exact des paquets, leurs identifiants et les sources ; aucun total de paquets n'est déduit des DLL. Validation solo distincte de la validation coop (hôte local, non serveur dédié).
+Liste exacte des **86 paquets Gale** fournie par le joueur le 24/12. Recoupée avec les logs et l'inventaire BepInEx du profil : **89 plugins chargés, 0 échec, 0 ignoré**. Le nombre de plugins ne correspond pas au nombre de paquets ; les bibliothèques et paquets multi-DLL expliquent notamment cet écart. La composition est figée pour la phase de configuration ; campagne et tests coop encore à valider.
 
-Les numéros reprennent l’ordre de la liste fournie. Ils ne fixent aucune priorité de chargement. Pour connaître les plugins effectivement chargés et leur ordre d’initialisation, consulter les lignes `Loading` du `LogOutput.log` de la session. Un paquet peut contenir plusieurs DLL. Cette liste documentaire ne remplace pas un export Gale.
+Les numéros reprennent l'ordre de l'export, non un ordre de chargement. Les identifiants sont reproduits tels que fournis. Le relevé texte n'indique pas le catalogue de chaque paquet (Hexium ou Thunderstore) ; conserver le profil Gale d'origine pour le partage.
 
-[Journal et contrôles](JOURNAL.md) · [Candidats](CANDIDATS.md) · [Profils graphiques](Documentation/Profils-graphiques.md) · [Archive v0.2.0](Modlists/v0.2.0.md)
+[Journal](JOURNAL.md) · [Candidats](CANDIDATS.md) · [Changelog](CHANGELOG.md) · [Profils graphiques](Documentation/Profils-graphiques.md)
 
-## Paquets installés
+## Paquets du profil partagé
 
 | N° | Identifiant complet Gale avec version | Fonction |
 |---:|---|---|
@@ -33,84 +33,79 @@ Les numéros reprennent l’ordre de la liste fournie. Ils ne fixent aucune prio
 | 19 | `BarryWhite-ValPerfPatcher-1.0.34` | Optimisations et cache |
 | 20 | `Ivvty-WeatherOverhaul-1.5.2` | Rendu météo |
 | 21 | `ValheimModding-JsonDotNET-13.0.4` | Bibliothèque JSON |
-| 22 | `warpalicious-More_World_Locations_AIO-5.3.0` | Lieux, ports et marchands |
+| 22 | `warpalicious-More_World_Locations_AIO-5.3.1` | Lieux, ports et marchands |
 | 23 | `warpalicious-Procedural_Roads-1.4.4` | Réseau routier |
-| 24 | `Smoothbrain-DualWield-1.0.12` | Combat à deux armes |
-| 25 | `Smoothbrain-Evasion-1.0.5` | Esquive |
-| 26 | `Smoothbrain-Tenacity-1.0.5` | Ténacité |
-| 27 | `Smoothbrain-Lumberjacking-1.0.7` | Bûcheronnage |
-| 28 | `Smoothbrain-Ranching-1.1.9` | Élevage |
-| 30 | `Smoothbrain-PackHorse-1.0.5` | Capacité de transport |
-| 31 | `Smoothbrain-Mining-1.1.7` | Minage |
-| 32 | `Smoothbrain-Blacksmithing-1.3.6` | Forge |
-| 33 | `Xutz-ValheimCuisine-2.3.7` | Cuisine et recettes |
-| 34 | `Smoothbrain-Foraging-1.0.11` | Cueillette |
-| 35 | `Smoothbrain-Exploration-1.0.5` | Exploration |
-| 36 | `Smoothbrain-Vitality-1.1.6` | Vitalité |
-| 37 | `Smoothbrain-SmartSkills-1.0.3` | Récupération des compétences |
-| 38 | `Azumatt-Recipe_Description_Expansion-1.1.9` | Descriptions de recettes |
-| 39 | `Azumatt-AAA_Crafting-2.1.12` | Fabrication en série |
-| 40 | `Azumatt-AzuCraftyBoxes-1.8.28` | Fabrication depuis les coffres |
-| 41 | `Smoothbrain-Resurrection-1.0.15` | Résurrection en coopération |
-| 42 | `Searica-DodgeShortcut-1.4.0` | Raccourci d’esquive |
-| 43 | `OdinPlus-OdinCampsite-1.6.7` | Campement et couchage |
-| 44 | `BjornToGame-LivingVillages-0.35.26` | Villages, quêtes et attributs |
+| 24 | `Smoothbrain-Evasion-1.0.5` | Esquive |
+| 25 | `Smoothbrain-Tenacity-1.0.5` | Ténacité |
+| 26 | `Smoothbrain-Lumberjacking-1.0.7` | Bûcheronnage |
+| 27 | `Smoothbrain-Ranching-1.1.9` | Élevage |
+| 28 | `Smoothbrain-PackHorse-1.0.5` | Capacité de transport |
+| 29 | `Smoothbrain-Mining-1.1.7` | Minage |
+| 30 | `Smoothbrain-Blacksmithing-1.3.6` | Forge |
+| 31 | `Xutz-ValheimCuisine-2.3.7` | Cuisine et recettes |
+| 32 | `Smoothbrain-Foraging-1.0.11` | Cueillette |
+| 33 | `Smoothbrain-Exploration-1.0.5` | Exploration |
+| 34 | `Smoothbrain-Vitality-1.1.6` | Vitalité |
+| 35 | `Smoothbrain-SmartSkills-1.0.3` | Récupération des compétences |
+| 36 | `Azumatt-Recipe_Description_Expansion-1.1.9` | Descriptions de recettes |
+| 37 | `Azumatt-AzuCraftyBoxes-1.8.28` | Fabrication depuis les coffres |
+| 38 | `Smoothbrain-Resurrection-1.0.15` | Résurrection en coopération |
+| 39 | `Searica-DodgeShortcut-1.4.0` | Raccourci d’esquive |
+| 40 | `OdinPlus-OdinCampsite-1.6.7` | Campement et couchage |
+| 41 | `BjornToGame-LivingVillages-0.35.26` | Villages, quêtes et attributs |
+| 42 | `Worobeyko-VikingsForHire-1.6.9` | Compagnons et factions (modules chargés) |
+| 43 | `Hypnogoogic-Content_Ancient_Cult-1.2.6` | Aventure et château |
+| 44 | `blacks7ar-OreMines-1.2.1` | Mines supplémentaires |
+| 45 | `OdinPlus-OdinArchitect-1.9.6` | Construction |
+| 46 | `MagicMike-CorewoodFortified-1.2.10` | Fortifications et balistes |
+| 47 | `SmeagsMods-PairedDrawbridges-0.2.1` | Ponts-levis jumelés |
+| 48 | `MonkeyMagicMan-AlfarBuildPieces-1.0.0` | Pièces de construction |
+| 49 | `JamesJonesTV-RavenwoodDwarvenKingdoms-1.1.0` | Ponts et pièces naines |
+| 50 | `Caenos-MoonforgedBuildPieces-2.0.5` | Construction |
+| 51 | `Caenos-MoonforgedLightsAndDecor-1.0.8` | Éclairage et décoration |
+| 52 | `Caenos-MoonforgedGatesAndFences-1.1.3` | Portes et clôtures |
+| 53 | `Caenos-MoonforgedBells-1.0.0` | Cloches |
+| 54 | `Erkle64-Plateautem-0.4.3` | Terrassement |
+| 55 | `KydlDev-KydlCore-1.2.4` | Bibliothèque KydlDev |
+| 56 | `KydlDev-ChestSnapping-2.1.3` | Alignement et empilement de coffres |
+| 57 | `MSchmoecker-MultiUserChest-0.6.2` | Accès simultané aux coffres |
+| 58 | `OdinPlus-OdinsFoodBarrels-1.4.2` | Stockage alimentaire |
+| 59 | `blacks7ar-OdinsHares-1.3.4` | Lièvres, élevage |
+| 60 | `Vapok-AutoFeedRedux-2.0.16` | Nourrissage automatique |
+| 61 | `blacks7ar-TarCollector-1.1.9` | Collecte de goudron |
+| 62 | `blacks7ar-GuckCollector-1.1.9` | Collecte de guck |
+| 63 | `Vapok-XPortalNetworks-2.0.18` | Réseau de portails |
+| 64 | `OdinPlus-TeleportCreatures-0.4.1` | Transport de créatures |
+| 65 | `Mydayyy-ServerSideMap-1.3.14` | Carte partagée |
+| 66 | `TastyChickenLegs-AutomaticFuel-1.6.5` | Alimentation et feux |
+| 67 | `blacks7ar-Fermenting-1.1.8` | Fermentation |
+| 68 | `blacks7ar-FoodDurationMultiplier-1.1.7` | Durée des aliments |
+| 69 | `Azumatt-SleepSkip-1.3.2` | Sommeil coop |
+| 70 | `blacks7ar-BoatAdditions-1.4.5` | Bateaux |
+| 71 | `OdinPlus-CraftyCartsRemake-3.2.4` | Ateliers mobiles |
+| 72 | `MagicMike-DestroyIt-1.0.6` | Démolition ciblée |
+| 73 | `Azumatt-AAABuildMenu-1.0.6` | Catégories de construction |
+| 74 | `YouDied-Low_Health_Indicator-1.3.0` | Alerte santé |
+| 75 | `Skitale-ValheimAdminForge-0.5.0` | Outil administrateur |
+| 76 | `MagicMike-MyDirtyHoe-2.4.9` | Terrassement et pentes |
+| 77 | `blacks7ar-FineWoodFurnitures-1.1.3` | Mobilier |
+| 78 | `Cartur-Carturs_UI_HUD-1.1.13` | Interface nordique et slots |
+| 79 | `SmeagsMods-HearthfirePizzeria-0.1.2` | Four et recettes de pizza |
+| 80 | `Azumatt-AzuAutoStore-3.1.7` | Tri rapide d'inventaire |
+| 81 | `Wire-WiresShadows-0.9.4` | Ombres et rendu local |
+| 82 | `Smoothbrain-ServerCharacters-1.4.17` | Personnages côté serveur |
+| 83 | `RustyMods-DualWielder-1.1.3` | Combat à deux armes |
+| 84 | `Akuichi-ReforgedPotential-2.0.13` | Forge du potentiel |
+| 85 | `Vapok-BaitMeBruh-1.0.8` | Pêche |
+| 86 | `southsil-SouthsilArmor-3.2.3` | Armures supplémentaires |
 
-## Ajouts observés en jeu le 21 décembre
+## Distinctions importantes
 
-Les lignes ci-dessous prolongent le relevé initial avec les noms et versions des journaux BepInEx. Un export Gale actualisé reste nécessaire pour confirmer le total actif et les identifiants de distribution. Les numéros historiques sont conservés (29 et 48 retirés). Les 83 plugins du dernier log ne correspondent pas à 83 paquets Gale.
+- Versions déclarées par les DLL : RavenwoodDwarvenKingdoms 1.0.9 (paquet 1.1.0), TeleportCreatures 0.4.0 (paquet 0.4.1), ServerSideMap 1.3.14.0 (paquet 1.3.14).
+- Rendu HD : HDValheimTextures 1.26.0 + ValheimHDTerrain 2.3.0 présents dans les logs mais absents de l'export des paquets ; installation graphique à documenter séparément. Willybach HD Seasonality et correctif RtD HD figurent dans l'export. Le profil Classic doit conserver le même contenu gameplay tout en retirant seulement les éléments graphiques compatibles avec cette séparation ; test de connexion mixte indispensable. Wire's Shadows 0.9.4 est facultatif côté client.
+- VikingsForHire 1.6.9 charge les modules noyau, Companions et Factions ; conserver l'objectif d'un compagnon par joueur, ne pas activer les systèmes de colonie différés.
+- Cartur remplace les anciennes options de slots et d'interface ; AzuEPI n'est pas installé. AzuAutoStore remplace VariaChestFocus. RustyMods DualWielder remplace Smoothbrain DualWield. Les mods Valkyr ne sont pas inclus.
+- [Journal du 24/12](JOURNAL.md) : génération et rechargement RhivenBeta réussis, seconde seed retenue pour le monde final. Seul message rouge récurrent identifié : shader Unity. Les tests de certaines fonctionnalités et le multijoueur restent à conduire.
+- Le code de partage Gale sera produit après paramétrage et essai de réimport. Ne pas publier de sauvegarde, données serveur, identifiants, fichiers tiers ou logs bruts.
 
-| N° | Mod et version | Lot et état |
-|---|---|---|
-| 45 | Worobeyko · VikingsForHire 1.6.9 | [06B](Documentation/Lot-06B-Compagnons.md) · noyau, Companions et Factions. Recrutement à confirmer après Eikthyr. |
-| 46 | blacks7ar · OreMines 1.2.1 | 06C · mines testées. Accès à un donjon RtDLegends à vérifier. |
-| 47 | Hypnogoogic · Content Ancient Cult 1.2.6 | [06C](Documentation/Aventures-Ancient-Cult.md) · château observé, intérieur à découvrir. |
-| 49 | MagicMike · CorewoodFortified 1.2.10 | 07A · chargé, tester la baliste en coopération. |
-| 50 | OdinPlus · OdinArchitect 1.9.6 | 07A · chargé, vérifier les jardinières. |
-| 51 | SmeagsMods · PairedDrawbridges 0.2.1 | 07A · chargé, tester les deux rives avec deux joueurs. |
-
-## Ajouts des lots 07B à 08G (22–23 décembre)
-
-Noms des paquets usuels ou noms des plugins vus au lancement ; versions DLL lorsqu'elles diffèrent du paquet. Voir le [journal](JOURNAL.md) pour les tests détaillés.
-
-| Lot | Mod | Version | État |
-|---|---|---|---|
-| 07B | AlfarBuildPieces | 1.0.0 | Chargé ; portail circulaire autorise métal, règle de groupe maintenue. |
-| 07B | ChestSnapping / KydlCore | 2.1.3 / 1.2.3 | Solo OK ; versions Hexium, éviter doublons de catalogues. |
-| 07B | RavenwoodDwarvenKingdoms | 1.1.0 (DLL 1.0.9) | Chargé ; ponts à tester. |
-| 07B | MoonforgedBuildPieces | 2.0.5 | Chargé ; essais de pièces Moonforged appréciés. |
-| 07B | MoonforgedLightsAndDecor | 1.0.8 | Chargé ; couleurs, feux et persistance à vérifier. |
-| 07B | MoonforgedGatesAndFences | 1.1.3 | Chargé ; portes et collisions à vérifier. |
-| 07B | MoonforgedBells | 1.0.0 | Chargé ; son et animations coop à vérifier. |
-| 07B/08G | Plateautem | 0.4.3 | Thunderstore ; terrassement solo OK, persistance coop à vérifier. |
-| 08A | MultiUserChest | 0.6.2 | Chargé ; accès simultané à tester. |
-| 08A | VariaChestFocus | 0.1.23 | Tri solo OK ; exception à la fermeture à surveiller. |
-| 08A | OdinsFoodBarrels | 1.4.2 | Chargé ; restrictions et YAML CraftyBoxes à contrôler. |
-| 08B | OdinsHares | 1.3.4 | Lièvres observés ; apprivoisement/élevage à tester. |
-| 08B | AutoFeedRedux | 2.0.16 | Chargé ; nourrissage coop à vérifier. |
-| 08B | TarCollector | 1.1.9 | Chargé ; récolte à confirmer. |
-| 08B | GuckCollector | 1.1.9 | Chargé ; récolte à confirmer. |
-| 08C | XPortalNetworks | 2.0.18 | Portails distants solo OK. |
-| 08C | ServerSideMap | 1.3.14.0 | Chargé, fichier de carte créé ; partage coop à vérifier. |
-| 08C | TeleportCreatures | 0.4.0 | Chargé ; animaux apprivoisés/montures en coop à tester. |
-| 08D | AutomaticFuel | 1.6.5 | Thunderstore ; remplace BreatheEasy et EternalFires, configuration à finaliser. |
-| 08D | Fermenting | 1.1.8 | Chargé ; config modérée à régler. |
-| 08D | FoodDurationMultiplier | 1.1.7 | Chargé ; durée modérée à régler. |
-| 08D | SleepSkip | 1.3.2 | Chargé ; vote coop à tester. |
-| 08E | CraftyCartsRemake | 3.2.4 | Solo OK, prélève les ressources en coffres avec AzuCraftyBoxes. |
-| 08E | BoatAdditions | 1.4.5 | Bateaux testés en solo, retenus. |
-| 08E | DestroyIt | 1.0.6 | Chargé ; démolition ciblée à vérifier. |
-| 08F | AAABuildMenu | 1.0.6 | Catégories solo OK ; remplace BetterBuildMenu. |
-| 08F | Low Health Indicator | 1.3.0 | Solo OK, alerte sonore confirmée ; client facultatif. |
-| 08F | ValheimAdminForge | 0.5.0 | Spawn solo OK ; GUI sous surveillance, admin seul en coop à confirmer. |
-| 08G | MyDirtyHoe | 2.4.9 | Rampes et nivellement solo OK. |
-| 08G | FineWoodFurnitures | 1.1.3 proposée | Installation déclarée après dernier log ; version, chargement et pièces à confirmer. |
-
-**Hors inventaire actif :** Sailing et BetterBuildMenu (supprimés le 23/12), RavenwoodVikingHouses (supprimé le 22/12), DarkWoodFurnitures (installé par erreur puis désinstallé au profit de FineWoodFurnitures), Selective Free Build (désactivé). FeatherCollector et Recycle N Reclaim écartés. 
-
-## Périmètre et suivi
-
-- Les installations manuelles dans le répertoire Steam sont hors décompte ; le log confirme HDValheimTextures 1.26.0 et ValheimHDTerrain 2.3.0. Relever leurs versions séparément pour reproduire le rendu HD.
-- Les décisions de test ne valent pas installation. Par exemple, [AzuEPI](Documentation/Lot-09A-Inventaire.md) et [ServerCharacters](Documentation/Serveur-ServerCharacters.md) ne figurent pas dans cette liste.
-- Avant chaque lot, comparer l’export Gale à cette table par auteur, nom et version. Relever les ajouts, retraits, désactivations, changements de version et de configuration.
-- Après chaque changement du profil de référence, mettre à jour ce fichier le [changelog](CHANGELOG.md) et le [journal](JOURNAL.md) dans Git. Noter la date, le périmètre du test, les anomalies et les vérifications restantes. Conserver les essais isolés dans la documentation jusqu’à leur intégration.
+[Inventaire et états détaillés avant le gel (23 décembre)](https://github.com/Rhivens/Rhiven-Valheim/blob/6129b71fdda5aacec7c2d403607f0409edd30975/MODLIST.md) · [Archive v0.2.0](Modlists/v0.2.0.md)

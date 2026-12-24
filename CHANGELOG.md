@@ -2,6 +2,29 @@
 
 Uniquement les modifications réellement effectuées ou retenues dans le profil de référence ; les essais, erreurs et diagnostics restent dans le [journal](JOURNAL.md). Les versions actives sont dans la [modlist](MODLIST.md). « Retenu en test » ne signifie pas validation multijoueur ou définitive.
 
+## 24 décembre 2026 — RhivenHeim 5.0, composition figée
+
+- Nom définitif du profil Gale : **RhivenHeim 5.0**. 86 paquets avec versions exactes, 89 plugins chargés, 0 échec. La configuration et la validation coop restent à réaliser.
+- **Seed définitive : `htEF4sU4LC`**, retenue après comparaison avec ZtgnXdEbzw pour le terrain de base et la baie proche du spawn.
+- Versions confirmées : KydlCore **1.2.4**, ChestSnapping 2.1.3 ; More World Locations AIO **5.3.1** ; TeleportCreatures **0.4.1** (DLL 0.4.0) ; FineWoodFurnitures 1.1.3.
+- Valkyr et son module Armor **écartés du pack commun** malgré les essais positifs : préserver le partage par code Gale. SouthsilArmor conservé. Pas de VPO pour le moment.
+
+## 23 décembre 2026 — Lots 09–10 et derniers ajouts
+
+| Ajout effectif | Décision |
+|---|---|
+| Cartur UI HUD 1.1.13 | Retenu pour l'interface nordique et les slots. |
+| HearthfirePizzeria 0.1.2 | Four testé, retenu. |
+| AzuAutoStore 3.1.7 | Retenu pour vidage rapide ; VariaChestFocus retiré. |
+| Wire's Shadows 0.9.4 | Retenu, réglages locaux adaptés aux PC. |
+| ServerCharacters 1.4.17 | Retenu, intro désactivée, coop à valider. |
+| DualWielder 1.1.3 (RustyMods) | Remplace Smoothbrain DualWield. |
+| ReforgedPotential 2.0.13 | Retenu pour réglage de la Forge du potentiel. |
+| BaitMeBruh 1.0.8 | Retenu après essai pêche. |
+| SouthsilArmor 3.2.3 | Retenu pour diversité des armures ; confirmé le 24/12. |
+
+**Retraits et exclusions :** RuneheimUI et Core écartés au profit de Cartur ; AzuEPI non retenu ; AAA Crafting retiré (interface redondante), AAABuildMenu conservé. CDEV AdvancedArmorStand retiré (interaction CraftyCarts), support vanilla conservé. VariaChestFocus retiré, Smoothbrain DualWield remplacé. VPO différé pour éviter une installation native manuelle. Jewelcrafting et Epic Loot non retenus.
+
 ## 23 décembre 2026 — Lots 07B à 08G
 
 **Ajouts effectifs et retenus en solo / installés pour test** (versions et précision de validation dans [MODLIST](MODLIST.md)) :

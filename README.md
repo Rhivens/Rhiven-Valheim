@@ -1,16 +1,18 @@
-# RhiValheim — Rhiven-Valheim
+# RhivenHeim 5.0 — Rhiven-Valheim
 
-Full Overhaul coopératif de Valheim 1.0.32 avec Gale. Une nouvelle campagne pour quatre joueurs potentiels ayant déjà 2 000 à 3 000 heures de jeu : exploration, magie, construction XXL, progression, PNJ, artisanat et immersion. Magie précoce, spécialisations sans classes rigides, difficulté stimulante sans sacs à PV, francisation et versions maîtrisées. Stabilité et cohérence avant quantité. Ne pas modifier le monde vanilla actuel (Mistlands).
+Full Overhaul coopératif de Valheim 1.0.32 avec Gale. Une nouvelle campagne pour quatre joueurs potentiels ayant déjà 2 000 à 3 000 heures de jeu : exploration, magie, construction XXL, progression, PNJ, artisanat et immersion. Magie précoce, spécialisations sans classes rigides, difficulté stimulante sans sacs à PV, francisation et versions maîtrisées. Stabilité et cohérence avant quantité. Ne pas modifier le monde vanilla distinct.
 
-## Point de reprise · 23 décembre 2026 (11 h 44)
+## Point de reprise · 24 décembre 2026
 
-**Lots 07B à 08G parcourus.** Dernier journal : 83 plugins BepInEx chargés, aucun échec de chargement, une exception VariaChestFocus à la fermeture. FineWoodFurnitures vient de remplacer DarkWoodFurnitures par correction de sélection ; prochain lancement à vérifier. Sailing et BetterBuildMenu retirés, AAABuildMenu retenu. [Inventaire actuel](MODLIST.md) et [journal des tests](JOURNAL.md).
+**Composition figée : 86 paquets Gale, 89 plugins BepInEx.** Profil RhivenHeim 5.0 créé par duplication du profil de référence. Les tests de génération puis de rechargement de RhivenBeta ont réussi ; la deuxième seed a également été générée sans nouvel incident bloquant. Les versions exactes des paquets se trouvent dans la [modlist](MODLIST.md). Le [journal](JOURNAL.md) distingue les essais effectués et les validations restantes.
 
-**Prochain lot : inventaire et interface**, puis contrôles des candidats restants, performances, configuration et tests coop Classic/HD. Partie hébergée par le joueur hôte depuis le menu du jeu, sans serveur dédié. ValheimAdminForge reste sous surveillance.
+**Prochaine étape :** terminer le nettoyage des résidus, examiner CFG/YAML/JSON par lots (génération, gameplay, coopération, stockage, interface et performances), tester la coopération sur un monde provisoire, puis générer le monde final et partager le profil Gale. Partie hébergée par le joueur hôte depuis le menu du jeu, sans serveur dédié. ValheimAdminForge reste sous surveillance. Aucune validation complète en coop n'est encore acquise.
 
 **Règles de campagne :** recettes débloquées naturellement, constructions payantes, pas de transport de minerais/métaux/lingots à travers les portails (même ceux qui le permettent techniquement). Le groupe accepte ponctuellement des ressources déjà découvertes fournies par l'admin pour les grands chantiers collectifs, afin de limiter le farming redondant sans accélérer la progression. Pas de nouvelle monnaie.
 
-**Monde :** figer mods et configurations après validation, prévisualiser les seeds, générer un monde jetable pour inspection en GodMode, puis recréer le monde définitif avec la même seed avant distribution du profil Gale. Seeds retenues pour repérage : `ZtgnXdEbzw`, `htEF4sU4LC`, `rPRFDQDA8Q`, `EQ3`, `tSEBJQYhef` (ordre de préférence provisoire). Grande île de départ, terrain relativement plat et baie assez vaste pour un port.
+**Monde :** seed définitive retenue `htEF4sU4LC` (RhivenBeta02), pour son emplacement de base proche du spawn et sa baie. Premier choix `ZtgnXdEbzw` écarté après comparaison sur le terrain. Figer les paramètres de génération avant la création définitive ; conserver les mondes/PJ de reconnaissance séparés afin de ne pas transmettre une carte dévoilée. Lancer la campagne après vérification, avec le code Gale exporté et contrôlé dans un profil propre.
+
+**Visuels :** Cartur retenu pour l'interface nordique ; SouthsilArmor pour le choix d'armures ; Valkyr écarté afin de préserver une installation simple par code Gale. Profil Classic et HD : même contenu gameplay, après vérification des modules graphiques facultatifs et de la compatibilité réseau.
 
 ## Les cinq fichiers de référence
 
@@ -24,7 +26,7 @@ Full Overhaul coopératif de Valheim 1.0.32 avec Gale. Une nouvelle campagne pou
 
 ## Méthode
 
-Comparer à la modlist avant de sélectionner un lot ; vérifier Hexium/Gale, les dépendances et la compatibilité. Tester par lots sur une copie du monde, analyser le log, exporter le profil, puis consigner les décisions. Ne pas mettre à jour globalement pendant une campagne. Chercher des nouveautés au lieu de reproduire mécaniquement RhivenLast 3.0 (75 paquets historiques). Classic et HD ont les mêmes versions et le même contenu ; seuls les visuels restent facultatifs.
+Comparer à la modlist avant de sélectionner un lot ; vérifier Hexium/Gale, les dépendances et la compatibilité. Tester par lots sur une copie du monde, analyser le log, exporter le profil, puis consigner les décisions. Ne pas mettre à jour globalement pendant une campagne. Chercher des nouveautés au lieu de reproduire mécaniquement RhivenLast 3.0 (75 paquets historiques). Classic et HD doivent partager les mêmes versions et le même contenu gameplay ; seuls les visuels restent facultatifs.
 
 Les [fiches techniques](Documentation/) et [archives](Modlists/) restent disponibles depuis les documents correspondants. [Configuration et sauvegardes](Configurations/README.md). [État complet avant réorganisation du 22 décembre 2026](https://github.com/Rhivens/Rhiven-Valheim/tree/2a0e937fedbf820d8022b817a6213d8e82acc2c0).
 

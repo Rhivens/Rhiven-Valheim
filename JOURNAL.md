@@ -2,6 +2,53 @@
 
 Ce fichier centralise les observations, anomalies et tests à poursuivre, positifs comme négatifs. Pour les ajouts effectivement retenus, consulter le [changelog](CHANGELOG.md). Les fiches techniques liées restent les références détaillées.
 
+## 24 décembre 2026 — RhivenHeim 5.0 : gel de la composition
+
+- Profil définitif du modpack créé par duplication, nommé RhivenHeim 5.0. Export texte : 86 paquets Gale, 89 plugins BepInEx. KydlCore 1.2.4 sans doublon et ChestSnapping 2.1.3 chargés. Mise à jour KydlCore : corrections de localisation en français, vérifier menu F6 et empilement en jeu. More World Locations AIO 5.3.1, TeleportCreatures 0.4.1 (DLL 0.4.0), SouthsilArmor 3.2.3 confirmés.
+- Valkyr volontairement exclu du profil partagé (voir essai du 23/12). Pas d'installation manuelle imposée aux joueurs.
+- Audit de l'arborescence BepInEx : aucune DLL des mods retirés identifiée ; trois CFG orphelins à archiver (`dev.ontrigger.vpo.cfg`, `org.bepinex.plugins.dualwield.cfg`, `revel.lokivalkyr.cfg`), dossier `cache/LokiValkyr` et ancien rapport RuneheimSupport. Ne pas supprimer les configurations/ressources HD actives ni le cache global Gale. Nettoyage du cache ValPerfPatcher prévu avant création définitive, puis reconstruction au premier lancement. Distinguer les données des mondes d'essai et celles du futur monde.
+- Préparation de CFG/YAML/JSON par lots : génération du monde en premier, puis équilibre, coopération et synchronisation, stockage, raccourcis/interface, performances par profil. Ne pas figer le monde avant ces réglages.
+
+### Génération, sauvegarde et comparaison des seeds
+
+| Contrôle | RhivenBeta — ZtgnXdEbzw | RhivenBeta (rechargement) | RhivenBeta02 — htEF4sU4LC |
+|---|---:|---:|---:|
+| Plugins chargés | 89 | 89 | 89 |
+| Échecs | 0 | 0 | 0 |
+| Erreurs | 1 | 1 | 1 |
+| Avertissements | 2 222 | 94 | 1 936 |
+| Villages automatiques | 4/6 | 4 rechargés | 4/6 |
+| Placement incomplet de locations (messages) | 78 | non applicable | 86 |
+| Avertissements de routes | 168 | 0 | 193 |
+| Mines d'étain, variantes 01+02 | 100 | — | 63 |
+| Mines de fer, variantes 01+02 | 10 | — | 4 |
+| Mines de charbon, variantes 01+02 | 57 | — | 64 |
+
+- Seule erreur rouge dans les trois logs : `Desired shader compiler platform 4 is not available in shader blob`, déjà vue avant Valkyr ; origine précise non établie. Pas d'exception relevée. Rechargement de RhivenBeta valide sauvegarde et quatre plans des villages ; rechargement de RhivenBeta02 non encore effectué dans ce relevé.
+- Avertissements de génération : colliders à échelle négative (1 470 puis 1 327), copie de textures (422 puis 261), contraintes de routes et de placement ; ces volumes varient selon le parcours et la génération, ne sont pas un benchmark FPS. Plusieurs variantes OreMines (charbon 01, fer 01, blackmetal 01, flametal 02) à zéro dans les deux seeds, d'autres variantes se placent. Fortress Mountain absent sur les deux ; COAH utilise un sommet de repli ; vérifier l'accès au château, aux mines et aux donjons. Sur RhivenBeta un mock de PNJ de MWL_Port1 non résolu, non reproduit sur les logs suivants (peut dépendre de l'exploration). XPortalNetworks ignore 13 entrées de noms invalides dans son JSON ; vérifier lors du paramétrage. Pas de conclusion de conflit global.
+- **Seed retenue : `htEF4sU4LC`**. La baie et la zone de construction proche du point de spawn l'emportent sur les quantités de mines. Les deux mondes sont provisoires. Après finalisation des réglages de génération, contrôler les locations et préserver le brouillard de guerre du monde définitif ; ne pas réutiliser les données de carte du monde de reconnaissance. La génération vanilla est normalement déterministe à seed/version identiques, les réglages et l'ordre de génération des mods peuvent modifier les placements.
+
+## 23 décembre 2026 — Lots 09–10 et derniers essais
+
+### Interface, fabrication et inventaire (09A–09B)
+- RuneheimUI 0.118.0 + Core 1.8.0 testés (traduction FR chargée) ; interface moderne jugée trop sombre. Cartur UI HUD 1.1.13 retenu pour son esthétique bois/bronze et ses slots. AAA Crafting faisait apparaître des contrôles en double ; désactivation d'AAA résout le problème, Cartur permet la fabrication par groupes de cinq avec Shift. Conserver AAABuildMenu (autre mod) et AzuCraftyBoxes. Les PNG de Cartur peuvent être surchargés dans `config/CarturUI`, mais pas de modification décidée ; demander l'avis du groupe.
+- Après redimensionnement de la fenêtre des coffres, certains slots d'inventaire ne répondaient plus lors de l'ouverture d'un coffre. Plusieurs ajustements puis réinitialisation de la disposition Cartur ont résolu le problème. Garder la disposition de base pour le partage, tester en coop l'inventaire, les slots, coffres ouverts et récupération après mort.
+- CDEV AdvancedArmorStand 0.1.4 : exception reproduite `CraftyCartsRemake.CCR_ChangeContainerInventorySize.Postfix → Container.Awake → CDEV StandSession.Create` ; retiré au profit du support vanilla. HearthfirePizzeria 0.1.2 : four testé positivement en solo, recette complète et transfert de pizza avec ValheimCuisine à vérifier.
+- VariaChestFocus retiré après erreurs à la fermeture ; des coffres de l'ancien monde étaient inaccessibles après désactivation, cause exacte non établie. Nouveau monde RhivenTest08 créé pour tester AzuAutoStore 3.1.7 : dépôt direct depuis l'inventaire confirmé ; favori par Alt+clic droit fonctionne, Alt+clic gauche non confirmé. Touche de vidage à harmoniser AZERTY ; contrôler protection des favoris, slots d'équipement, barre rapide, conteneurs pleins, accès simultané à deux et YAML. AzuCraftyBoxes conservé. Ne pas cumuler deux moteurs de tri.
+
+### Performances et personnage (10)
+- ValheimPerformanceOptimizations 2.5.2 différé : DLL native GfxPluginMDI.dll manquante, manipulation manuelle dans le dossier du jeu nécessaire ; inutile avant retour des joueurs sur configs modestes.
+- Wire's Shadows 0.9.4 retenu : sur le même emplacement de test, FPS précédents 70–85 puis gain annoncé de 5–10 FPS (RTX 4070, pas un benchmark exhaustif). Réglages client à individualiser ; sur RTX 3050, commencer avec ombres limitées, Enhanced shading / Improved AO / Contact shadows désactivés et tester rendu/fps réels. ValPerfPatcher 1.0.34 conservé.
+- ServerCharacters 1.4.17 chargé sans erreur et sauvegardes hôte confirmées ; intro Valkyr du jeu désactivée (sans rapport avec le body replacer). Tester avec un client distant : persistance d'objets/compétences, rejoin, mort et restrictions d'import. Configuration Hardcore et Backup Only à vérifier.
+
+### Combat, forge, pêche et armures
+- RustyMods DualWielder 1.1.3 remplace Smoothbrain DualWield 1.0.12. Deux armes identiques, deux différentes, arme+bouclier et changement d'arme+bouclier testés positivement ; animations appréciées. En coop, vérifier mort/reconnexion et compétences.
+- ReforgedPotential 2.0.13 installé, taux de succès à augmenter par choix du groupe ; config et test de forge à finaliser sans imposer de nouvelle filière de loot. Jewelcrafting et Epic Loot écartés.
+- BaitMeBruh 1.0.8 : essai de pêche réussi, effet observé avec canne vanilla ; vérifier filets, appâts, recettes et poissons RtDOcean/ValheimCuisine en coop.
+- SouthsilArmor 3.2.3 essayé sans Valkyr, armures appréciées. Vérifier recettes, équilibre et progression ; pas de validation exhaustive de tous les sets.
+- LokiValkyr 1.4.2 et Valkyr Armor 0.4.0 testés séparément du profil final : armures vanilla/RtD essayées sans clipping relevé ; certains pantalons noirs corrigés avec `ToonShading = true`. Les armures Valkyr sont des remplacements visuels, pas de nouveaux objets. Aucun problème rouge directement attribué aux mods lors des essais ; messages de casque à surveiller. **Décision du 24/12 : écartés du modpack final** pour conserver le partage Gale par code, sans manipulation manuelle. Ne pas redistribuer les ressources de l'auteur.
+- FineWoodFurnitures 1.1.3 effectivement chargé après correction de la sélection. ValheimAdminForge reste sous surveillance : erreurs GUILayout/GUIClips déjà vues et avertissement protocole réseau 42 vs 40 ; vérifier qu'un joueur non-admin n'a pas accès à ses commandes.
+
 ## 23 décembre 2026 — Lots 08D à 08G et bilan
 
 ### Lot 08D — Confort
@@ -83,9 +130,9 @@ Sur le monde de test, désactiver la gratuité du monde et du mode debug. Vider 
 | Dépendances | Comparer les versions requises de BepInEx, Jötunn, YamlDotNet et JsonDotNET. Vérifier les DLL facultatives et les exigences côté serveur et clients. |
 | Monde et performances | Avec RtDBiomes, More World Locations, Procedural Roads et LivingVillages, vérifier le placement, les routes, les collisions et les FPS. Changer de zone et revenir. Surveiller les exceptions répétées dans `ZNetScene.RemoveObjects` observées lors d’un essai avec LivingFactions, sans cause établie. |
 | Rendu | Tester Seasonality, le pack Willybach, le correctif RtDBiomes et WeatherOverhaul sur les deux profils. Vérifier le dossier de textures après synchronisation et au changement de saison. Comparer les performances à réglages constants avec ValPerfPatcher. |
-| Combat et progression | Contrôler les attaques secondaires de RtDLegends avec DualWield, l’XP d’Evasion via DodgeShortcut, le cumul des attributs de LivingVillages et les touches F7, F8 et F9. |
-| Inventaire et mort | Tester Resurrection et SmartSkills, la récupération d’une tombe avec inventaire plein, puis la reconnexion. Refaire le test lors de l’ajout d’AzuEPI. |
-| Cuisine, fabrication et stockage | Comparer les recettes à ValheimCuisine et RtDOcean. Tester AAA Crafting et AzuCraftyBoxes à deux sur un même coffre. Finaliser le YAML après sélection des conteneurs. |
+| Combat et progression | Contrôler les attaques secondaires de RtDLegends avec DualWielder, l’XP d’Evasion via DodgeShortcut, le cumul des attributs de LivingVillages et les touches F7, F8 et F9. |
+| Inventaire et mort | Tester Resurrection et SmartSkills, la récupération d’une tombe avec inventaire plein, puis la reconnexion. Vérifier la disposition Cartur et les favoris AzuAutoStore. |
+| Cuisine, fabrication et stockage | Comparer les recettes à ValheimCuisine et RtDOcean. Tester Cartur, AzuAutoStore et AzuCraftyBoxes à deux sur un même coffre. Finaliser le YAML après sélection des conteneurs. |
 
 ## Fiches et archives
 
