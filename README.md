@@ -2,17 +2,17 @@
 
 Full Overhaul coopératif de Valheim 1.0.32 avec Gale. Une nouvelle campagne pour quatre joueurs potentiels ayant déjà 2 000 à 3 000 heures de jeu : exploration, magie, construction XXL, progression, PNJ, artisanat et immersion. Magie précoce, spécialisations sans classes rigides, difficulté stimulante sans sacs à PV, francisation et versions maîtrisées. Stabilité et cohérence avant quantité. Ne pas modifier le monde vanilla distinct.
 
-## Point de reprise · 24 décembre 2026
+## Point de reprise · 25 décembre 2026
 
-**Composition figée : 86 paquets Gale, 89 plugins BepInEx.** Profil RhivenHeim 5.0 créé par duplication du profil de référence. Les tests de génération puis de rechargement de RhivenBeta ont réussi ; la deuxième seed a également été générée sans nouvel incident bloquant. Les versions exactes des paquets se trouvent dans la [modlist](MODLIST.md). Le [journal](JOURNAL.md) distingue les essais effectués et les validations restantes.
+**Composition figée : 87 paquets Gale dans le profil HD, 90 plugins BepInEx chargés sans échec.** Configurations finalisées ; monde définitif RhivenHeim5 généré et rechargé, exploration solo HD concluante. Les versions sont dans la [modlist](MODLIST.md), les validations dans le [journal](JOURNAL.md).
 
-**Prochaine étape :** terminer le nettoyage des résidus, examiner CFG/YAML/JSON par lots (génération, gameplay, coopération, stockage, interface et performances), tester la coopération sur un monde provisoire, puis générer le monde final et partager le profil Gale. Partie hébergée par le joueur hôte depuis le menu du jeu, sans serveur dédié. ValheimAdminForge reste sous surveillance. Aucune validation complète en coop n'est encore acquise.
+**Prochaine étape :** lancement coop avec les amis. Deux profils Gale, Classic et HD, et leurs codes ont été générés. Vérifier l'import propre, la connexion mixte, la synchronisation, les personnages et les permissions admin. Hébergement local depuis le menu du jeu, sans serveur dédié. Aucune validation complète en coop n'est encore acquise.
 
 **Règles de campagne :** recettes débloquées naturellement, constructions payantes, pas de transport de minerais/métaux/lingots à travers les portails (même ceux qui le permettent techniquement). Le groupe accepte ponctuellement des ressources déjà découvertes fournies par l'admin pour les grands chantiers collectifs, afin de limiter le farming redondant sans accélérer la progression. Pas de nouvelle monnaie.
 
-**Monde :** seed définitive retenue `htEF4sU4LC` (RhivenBeta02), pour son emplacement de base proche du spawn et sa baie. Premier choix `ZtgnXdEbzw` écarté après comparaison sur le terrain. Figer les paramètres de génération avant la création définitive ; conserver les mondes/PJ de reconnaissance séparés afin de ne pas transmettre une carte dévoilée. Lancer la campagne après vérification, avec le code Gale exporté et contrôlé dans un profil propre.
+**Monde :** RhivenHeim5, seed `htEF4sU4LC` choisie pour la baie et la base proche du spawn. Le PTR (RhivenPTR, profil Gale distinct, seed différente) sert de laboratoire pour les futures modifications afin de préserver la production. Garder les personnages et sauvegardes séparés.
 
-**Visuels :** Cartur retenu pour l'interface nordique ; SouthsilArmor pour le choix d'armures ; Valkyr écarté afin de préserver une installation simple par code Gale. Profil Classic et HD : même contenu gameplay, après vérification des modules graphiques facultatifs et de la compatibilité réseau.
+**Visuels :** Cartur retenu pour l'interface nordique ; SouthsilArmor pour les armures ; Valkyr écarté pour préserver le partage par code. Classic et HD partagent le gameplay ; seul le rendu diffère. Voir la [procédure d'export et d'installation HD](Documentation/Profils-graphiques.md).
 
 ## Les cinq fichiers de référence
 

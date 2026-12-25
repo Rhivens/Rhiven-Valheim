@@ -2,7 +2,14 @@
 
 Uniquement les modifications réellement effectuées ou retenues dans le profil de référence ; les essais, erreurs et diagnostics restent dans le [journal](JOURNAL.md). Les versions actives sont dans la [modlist](MODLIST.md). « Retenu en test » ne signifie pas validation multijoueur ou définitive.
 
-## 24 décembre 2026 — RhivenHeim 5.0, composition figée
+## 25 décembre 2026 — RhivenHeim 5.0, référence de distribution
+
+- **87 paquets Gale** : ajout final `Azumatt-AzuContainerSizes-1.1.8` le 24/12. Capacités réglées pour les grands entrepôts, test solo avec ChestSnapping réussi.
+- Deux profils Gale finalisés : **RhivenHeim 5.0 Classic** (compléments HD désactivés, Seasonality Default) et **RhivenHeim 5.0 HD** (WillybachHD, patch RtD HD). Codes générés ; ne pas diffuser le CFG privé ServerCharacters ni les bundles dupliqués dans les exports.
+- Paramétrage final retenu le 24/12 : stockage et fabrication 15 m, aliments durée ×2 avec dégradation, fermentation 20 min / 8 produits, torches nocturnes et feux permanents, progression des compétences et forge ajustées, alliés suiveurs téléportables, construction payante et transport maritime des métaux préservés. Voir [journal](JOURNAL.md).
+- Production RhivenHeim5 générée sur `htEF4sU4LC` ; environnement RhivenPTR distinct créé pour les futurs essais. Pas de mise à jour générale en cours de campagne.
+
+## 24 décembre 2026 — RhivenHeim 5.0, premier gel de la composition
 
 - Nom définitif du profil Gale : **RhivenHeim 5.0**. 86 paquets avec versions exactes, 89 plugins chargés, 0 échec. La configuration et la validation coop restent à réaliser.
 - **Seed définitive : `htEF4sU4LC`**, retenue après comparaison avec ZtgnXdEbzw pour le terrain de base et la baie proche du spawn.

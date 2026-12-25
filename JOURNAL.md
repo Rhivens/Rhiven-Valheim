@@ -2,7 +2,53 @@
 
 Ce fichier centralise les observations, anomalies et tests à poursuivre, positifs comme négatifs. Pour les ajouts effectivement retenus, consulter le [changelog](CHANGELOG.md). Les fiches techniques liées restent les références détaillées.
 
-## 24 décembre 2026 — RhivenHeim 5.0 : gel de la composition
+## 25 décembre 2026 — PTR et distribution Gale
+
+- RhivenPTR est créé sur un profil distinct, pour tester les évolutions futures sans modifier RhivenHeim5. Première génération par erreur sur la seed de production : mêmes quatre villages aux mêmes coordonnées et 38 mines de fer BOM_IronMine02. Génération recommencée sur une seed différente : quatre villages à des coordonnées différentes, 36/36 zones préparées et 36 mines de ce type. 90 plugins, aucun échec, 1 erreur de shader déjà connue, 1 357 avertissements ; 26 489 objets sauvegardés et arrêt normal. Le personnage de test est distinct. Rechargement PTR et tests multijoueurs à confirmer.
+- Export de code Gale : échec HTTP 502, export fichier de 1,16 Go. Cause identifiée : `BepInEx/config/Seasonality/willybachhd.bundle` (1,15 Go), resté dans Classic après désactivation du mod HD. Dans Classic, retirer le bundle et son manifest après sauvegarde, et remettre `Texture folder = Default`. Dans HD, conserver les fichiers localement mais les décocher dans les fichiers à exporter, puis valider avec **Done**. Les deux codes ont ensuite été générés avec succès. Voir [procédure](Documentation/Profils-graphiques.md).
+- Liste finale exacte reçue : 87 paquets (86 précédemment, plus AzuContainerSizes 1.1.8). Aucun autre changement de version signalé.
+
+## 24 décembre 2026 — Finalisation des réglages et monde de production
+
+- AzuContainerSizes 1.1.8 ajouté avant le gel définitif ; ChestSnapping retesté, redimensionnement à la volée et petits transferts d'objets réussis. 90 plugins chargés, aucun échec. Toujours sauvegarder et vider les conteneurs concernés avant une éventuelle réduction.
+- CFG/YAML audités, quatre YAML valides ; derniers ajustements confirmés par le joueur. Mémo des raccourcis distribué au joueur. Les choix détaillés ci-dessous résument les valeurs retenues, pas une copie brute des fichiers.
+- Avant la génération finale, cache de bundles ValPerfPatcher nettoyé, sans supprimer le cache de téléchargement Gale ; cache recréé au chargement.
+- Monde final **RhivenHeim5** : seed `htEF4sU4LC` ; génération, sauvegarde puis rechargement réussis en mode serveur (hôte seul). Session d'exploration solo HD avec personnage temporaire ensuite.
+
+| Contrôle | Génération | Rechargement | Exploration HD (~1 h) |
+|---|---:|---:|---:|
+| Plugins chargés | 90 | 90 | 90 |
+| Échecs / ignorés | 0 / 0 | 0 / 0 | 0 / 0 |
+| Erreurs | 1 | 1 | 1 |
+| Avertissements | 1 154 | 332 | 1 662 |
+| Villages | 4/6, 36/36 zones | 4 plans rechargés | 4 plans persistants |
+| Sauvegarde et arrêt | OK | OK | OK |
+
+- Même erreur de shader Unity dans toutes les sessions. Avertissements surtout liés aux colliders, textures, routes et locations. Pour la production, 38 mines de fer BOM_IronMine02 ; certaines variantes de mines et locations ne se placent pas. Suivre si un contenu essentiel manque pendant la campagne, pas de régénération automatique.
+- À la fin de l'exploration : trois avertissements Wire's Shadows de RenderTexture manquante, sans nouvelle exception observée ; surveiller si problème visuel réel. La durée et les zones visitées influencent le volume de warnings.
+- Première véritable connexion coop reste à effectuer : profils Classic et HD, ServerCharacters (persistance et accès), ServerSideMap (partage de carte), permissions AdminForge, XPortalNetworks et TeleportCreatures, stockage concurrent (conteneurs, favoris, tri, fabrication depuis coffres). Vérifier que les joueurs Classic gardent leur apparence non-HD. Aucune conclusion de validation réseau complète.
+
+### Réglages de référence (résumé)
+
+| Domaine | Paramètres retenus |
+|---|---|
+| LivingVillages | 6 villages visés ; recherche 60 s / maisons 20 s ; fallback désactivé ; régénération endurance par rang 0,3. |
+| OreMines | Chance de veines 60 ; distance 300 m fer/cuivre/charbon, 400 m étain/silex. |
+| VikingsForHire | Marchand selon boss, colonies NPC 10 %, KeepLoadedMax 0, troupeau 8, niveau max 40, salaire 5, réanimation 120 s. |
+| More World Locations | Téléportation aux ports désactivée. |
+| ReforgedPotential | Notifications globales, amélioration complète requise, coût croissant dès 5 par intervalle de 2 ; boss 8 : rang max 5, boucliers 4. |
+| Cuisine | Durée aliments ×2, dégradation conservée ; Fermenting 1 200 s (20 min), rendement 8. |
+| AutomaticFuel | Torches 17 h–8 h ; feux et braseros permanents ; générateur de bouclier exception permanente ; coûts de production conservés. |
+| AzuContainerSizes | Bois 36, fer 48, métal noir 63, grausten 72, personnel 48, armoire 108, karve 24, drakkar 60, charrette 48 cases. |
+| AzuAutoStore/AzuCraftyBoxes | Rayon 15 m ; tri vers stocks existants, pas de collecte au sol, protection des favoris et coffres privés ; laisser un exemplaire pour la fabrication. |
+| AutoFeedRedux | Rayon 10 m ; déplacement requis. |
+| TeleportCreatures | Alliés suiveurs, rayon 10 m et hauteur 3 m ; portails et donjons/basements autorisés pour alliés, donjons interdits pour montures ; aucun ennemi. Restrictions de métal du groupe conservées. |
+| SleepSkip / ServerCharacters | Sommeil 50 %, vote 30 s ; sauvegarde personnages 15 min et intro désactivée. CFG hôte privé hors export. |
+| Compétences | Pertes et bonus modulés par compétence ; Blacksmithing rang 80 pour amélioration extra, perte 2 ; Exploration multiplication trésor niveau 30 / chance 15 ; Vitality perte 4. |
+| AdminForge | Non-admin interdit, spawn créatures max 5 ; usage ponctuel. |
+| Seasonality | Quatre saisons, chacune 5 jours ; Texture folder distinct entre Classic et HD. |
+
+## 24 décembre 2026 — RhivenHeim 5.0 : premier gel de la composition
 
 - Profil définitif du modpack créé par duplication, nommé RhivenHeim 5.0. Export texte : 86 paquets Gale, 89 plugins BepInEx. KydlCore 1.2.4 sans doublon et ChestSnapping 2.1.3 chargés. Mise à jour KydlCore : corrections de localisation en français, vérifier menu F6 et empilement en jeu. More World Locations AIO 5.3.1, TeleportCreatures 0.4.1 (DLL 0.4.0), SouthsilArmor 3.2.3 confirmés.
 - Valkyr volontairement exclu du profil partagé (voir essai du 23/12). Pas d'installation manuelle imposée aux joueurs.

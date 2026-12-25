@@ -1,14 +1,14 @@
 # RhivenHeim 5.0 — Modlist réelle
 
-**24 décembre 2026 · Valheim 1.0.32 · profil Gale RhivenHeim 5.0**
+**25 décembre 2026 · Valheim 1.0.32 · profil Gale RhivenHeim 5.0 HD**
 
-Liste exacte des **86 paquets Gale** fournie par le joueur le 24/12. Recoupée avec les logs et l'inventaire BepInEx du profil : **89 plugins chargés, 0 échec, 0 ignoré**. Le nombre de plugins ne correspond pas au nombre de paquets ; les bibliothèques et paquets multi-DLL expliquent notamment cet écart. La composition est figée pour la phase de configuration ; campagne et tests coop encore à valider.
+Liste exacte des **87 paquets Gale** fournie par le joueur le 25/12. Les logs du profil HD et du PTR confirment **90 plugins chargés, 0 échec, 0 ignoré**. Le nombre de plugins ne correspond pas au nombre de paquets (DLL multiples, composants graphiques installés hors Gale). Composition figée ; configuration finale, génération et rechargement du monde validés en solo. Connexion réelle des autres joueurs encore à confirmer.
 
 Les numéros reprennent l'ordre de l'export, non un ordre de chargement. Les identifiants sont reproduits tels que fournis. Le relevé texte n'indique pas le catalogue de chaque paquet (Hexium ou Thunderstore) ; conserver le profil Gale d'origine pour le partage.
 
 [Journal](JOURNAL.md) · [Candidats](CANDIDATS.md) · [Changelog](CHANGELOG.md) · [Profils graphiques](Documentation/Profils-graphiques.md)
 
-## Paquets du profil partagé
+## Paquets du profil HD de référence
 
 | N° | Identifiant complet Gale avec version | Fonction |
 |---:|---|---|
@@ -98,14 +98,15 @@ Les numéros reprennent l'ordre de l'export, non un ordre de chargement. Les ide
 | 84 | `Akuichi-ReforgedPotential-2.0.13` | Forge du potentiel |
 | 85 | `Vapok-BaitMeBruh-1.0.8` | Pêche |
 | 86 | `southsil-SouthsilArmor-3.2.3` | Armures supplémentaires |
+| 87 | `Azumatt-AzuContainerSizes-1.1.8` | Capacité des conteneurs |
 
 ## Distinctions importantes
 
 - Versions déclarées par les DLL : RavenwoodDwarvenKingdoms 1.0.9 (paquet 1.1.0), TeleportCreatures 0.4.0 (paquet 0.4.1), ServerSideMap 1.3.14.0 (paquet 1.3.14).
-- Rendu HD : HDValheimTextures 1.26.0 + ValheimHDTerrain 2.3.0 présents dans les logs mais absents de l'export des paquets ; installation graphique à documenter séparément. Willybach HD Seasonality et correctif RtD HD figurent dans l'export. Le profil Classic doit conserver le même contenu gameplay tout en retirant seulement les éléments graphiques compatibles avec cette séparation ; test de connexion mixte indispensable. Wire's Shadows 0.9.4 est facultatif côté client.
+- Rendu HD : HDValheimTextures 1.26.0 + ValheimHDTerrain 2.3.0 présents dans les logs mais absents des paquets Gale ; installation graphique séparée. Le profil Classic désactive les paquets 15 et 18 ; `Texture folder = Default` dans Seasonality, contre `WillybachHD` en HD. WeatherOverhaul reste commun sauf décision ultérieure. Wire's Shadows 0.9.4 est facultatif côté client. Voir [profils graphiques](Documentation/Profils-graphiques.md) pour l'export et la recette mixte.
 - VikingsForHire 1.6.9 charge les modules noyau, Companions et Factions ; conserver l'objectif d'un compagnon par joueur, ne pas activer les systèmes de colonie différés.
 - Cartur remplace les anciennes options de slots et d'interface ; AzuEPI n'est pas installé. AzuAutoStore remplace VariaChestFocus. RustyMods DualWielder remplace Smoothbrain DualWield. Les mods Valkyr ne sont pas inclus.
-- [Journal du 24/12](JOURNAL.md) : génération et rechargement RhivenBeta réussis, seconde seed retenue pour le monde final. Seul message rouge récurrent identifié : shader Unity. Les tests de certaines fonctionnalités et le multijoueur restent à conduire.
-- Le code de partage Gale sera produit après paramétrage et essai de réimport. Ne pas publier de sauvegarde, données serveur, identifiants, fichiers tiers ou logs bruts.
+- [Journal](JOURNAL.md) : RhivenHeim5 (seed `htEF4sU4LC`) généré et rechargé ; session solo HD d'environ une heure, PTR sur une seed différente généré le 25/12. Une erreur de shader connue, aucun échec de chargement. Les tests coop restent à conduire.
+- Les deux codes de partage Gale ont été générés le 25/12 après exclusion du bundle HD volumineux. Réimport en profil vierge et vérification coop restent à confirmer. Ne pas publier les codes, sauvegardes, données serveur, identifiants, fichiers tiers ni logs bruts.
 
 [Inventaire et états détaillés avant le gel (23 décembre)](https://github.com/Rhivens/Rhiven-Valheim/blob/6129b71fdda5aacec7c2d403607f0409edd30975/MODLIST.md) · [Archive v0.2.0](Modlists/v0.2.0.md)

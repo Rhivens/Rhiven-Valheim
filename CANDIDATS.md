@@ -1,11 +1,10 @@
 # Candidats — RhivenHeim 5.0
 
-Dernier point : 24 décembre 2026. **La composition du profil est figée pour la phase de paramétrage.** Aucun ajout automatique. Les mods installés figurent dans [MODLIST](MODLIST.md), les validations restantes dans [JOURNAL](JOURNAL.md). Les réserves ci-dessous ne font pas partie du pack.
+Dernier point : 25 décembre 2026. **La composition du profil de production est figée.** Tester les futures évolutions sur RhivenPTR. Aucun ajout automatique. Les mods installés figurent dans [MODLIST](MODLIST.md), les validations restantes dans [JOURNAL](JOURNAL.md). Les réserves ci-dessous ne font pas partie du pack.
 
 ## En réserve
 
 - [ValheimPerformanceOptimizations](https://valheim.hexium.gg/mods/ontrigger/ValheimPerformanceOptimizations) 2.5.2 : différé. Le chargement nécessite aussi une DLL native GfxPluginMDI.dll dans le dossier du jeu, ce qui complique la distribution Gale. Ne réexaminer que si les joueurs aux PC modestes signalent un besoin, sans changer l'ensemble du pack.
-- [AzuContainerSizes](https://valheim.hexium.gg/mods/Azumatt/AzuContainerSizes) : seulement si la capacité des conteneurs devient insuffisante.
 ### Réserve de construction
 - SearsCatalog et Legacy Build Menu : alternatives uniquement si AAABuildMenu ne convient plus. Ne jamais cumuler les gestionnaires de menu.
 - CoreWoodPieces et RefinedStonePieces : hors sélection actuelle.
